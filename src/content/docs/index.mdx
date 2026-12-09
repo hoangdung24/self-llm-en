@@ -1,0 +1,37 @@
+---
+title: "Self-LLM: Open-Source Large Model Usage Guide"
+description: "A hands-on guide in English for deploying, using, and fine-tuning open-source large language models. Covers environment setup, FastAPI and vLLM serving, LangChain integration, LoRA fine-tuning, and MLX on Apple Silicon."
+---
+
+Self-LLM is a tutorial about open-source large language models. [Datawhale](https://github.com/datawhalechina/self-llm) wrote it in Chinese, and this site is the English translation of a selected part of it.
+
+The original guide walks through the full life of an open-source model: preparing the environment, downloading the weights, serving the model, and fine-tuning it. Each model has its own set of step-by-step lessons.
+
+## Start here
+
+1. [General Environment Setup](/general-setting): the shared setup that most lessons depend on.
+2. Pick a model from the sidebar and follow its lessons in order.
+
+## Translated models
+
+This site translates a chosen set of the most popular models. Each model page links to its source files in the original repository.
+
+- [Qwen3](/models/qwen3/01-model-structure): structure, vLLM and LMStudio serving, evaluation, LoRA, GRPO, and AMD deployment.
+- [DeepSeek-R1-Distill-Qwen](/models/deepseek-r1-distill-qwen/readme): FastAPI, LangChain, WebDemo, vLLM, and GRPO fine-tuning.
+- [Llama 3.1](/models/llama3-1/01-fastapi): serving, LangChain, LoRA, a reasoning chain, and GGUF export.
+- [LLaMA3](/models/llama3/01-fastapi): serving, LangChain, WebDemo, and LoRA fine-tuning.
+- [GLM-4](/models/glm-4/01-fastapi): serving, LangChain, WebDemo, vLLM, and LoRA fine-tuning.
+- [ChatGLM](/models/chatglm/01-transformer): Transformer deployment, FastAPI, Code Interpreter, a knowledge base, and LoRA.
+- [InternLM2](/models/internlm2/01-fastapi): serving, LangChain, WebDemo, and XTuner QLoRA fine-tuning.
+- [Gemma 3](/models/gemma3/01-fastapi): serving, Ollama, EvalScope, LoRA, GRPO, and AMD setup.
+- [MiniCPM](/models/minicpm/01-fastapi): serving, LoRA and full fine-tuning, WebDemo, and Transformers.
+- [Phi-4](/models/phi4/01-fastapi): serving, LangChain, WebDemo, LoRA, and GRPO.
+
+## MLX on Apple Silicon
+
+- [MLX Overview](/mlx/readme): a Gradio app and notebooks for running models locally on an Apple Silicon Mac.
+- [MLX-LM Introduction](/mlx/intro): how MLX-LM compares with vLLM and with plain CPU inference.
+
+## Source
+
+The original Chinese guide lives at [datawhalechina/self-llm](https://github.com/datawhalechina/self-llm). An AI produced the translation. Code blocks are unchanged from the original, except that Chinese comments inside the code were translated to English.
