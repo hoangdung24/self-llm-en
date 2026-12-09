@@ -18,7 +18,7 @@ CPU AI 395
 > Make sure of the version of the AMD chip. Currently AI 395 and AI 370 are supported.
 
 Download and install lemonade-server.
-![Downloading lemonade-server](/images/gemma3/11-01.png)
+![Downloading lemonade-server](/images/gemma3/11-01.webp)
 > The NPU needs a Windows 11 computer with an AMD Ryzen AI 300 series and a driver installation. Download and install the NPU driver first, then continue. See 7-gemma3-4b-itAMD环境部署.md.
 
 
@@ -110,20 +110,20 @@ if __name__ == "__main__":
 
 ```
 ## Supported hardware accelerators
-![Lemonade Server supported hardware accelerators](/images/gemma3/11-05.png)
+![Lemonade Server supported hardware accelerators](/images/gemma3/11-05.webp)
 
 ## Supported inference engines
-![Lemonade Server supported inference engines](/images/gemma3/11-06.png)
+![Lemonade Server supported inference engines](/images/gemma3/11-06.webp)
 
 ## Start the service
 > Enter Lemonade Server in the menu bar to start it. Click the matching icon in the menu.
 
-![Starting Lemonade Server from the menu](/images/gemma3/11-02.png)
+![Starting Lemonade Server from the menu](/images/gemma3/11-02.webp)
 
 Then select the matching model to start it. It can serve an OpenAI compatible service interface.
 
 
-![Selecting the model in Lemonade Server](/images/gemma3/11-03.png)
+![Selecting the model in Lemonade Server](/images/gemma3/11-03.webp)
 
 ## Service test
 
@@ -167,4 +167,4 @@ print(response)
 
 ```
 The returned result is shown below.
-![Lemonade Server test response](/images/gemma3/11-04.png)
+![Lemonade Server test response](/images/gemma3/11-04.webp)

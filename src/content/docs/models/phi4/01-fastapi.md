@@ -137,7 +137,7 @@ python /root/api.py
 ```  
 
 By default the service deploys on port 6006. When loading finishes, the following message means success.
-![Model loaded successfully](/images/phi4/image01-1.png)
+![Model loaded successfully](/images/phi4/image01-1.webp)
 
 #### (Optional) AutoDL platform - SSH port mapping
 
@@ -156,7 +156,7 @@ Call the service through the POST method. You can use curl as shown below.
 curl -X POST "http://127.0.0.1:6006" -H "Content-Type: application/json" -d "{\"prompt\": \"你好\", \"history\": []}"
 ```  
 
-![Calling the model](/images/phi4/image01-2.png)
+![Calling the model](/images/phi4/image01-2.webp)
 
 ### Method 2: Python requests library call
 
@@ -212,7 +212,7 @@ python /root/autodl-tmp/py_api.py
 ```
 
 #### Call result:
-![Python requests call result](/images/phi4/image01-3.png)
+![Python requests call result](/images/phi4/image01-3.webp)
 
 
 ### Method 3: ApiPost call
@@ -251,5 +251,5 @@ Content-Type: application/json
 ```
 
 Illustrated result:
-![ApiPost call example 1](/images/phi4/image01-4.png)
-![ApiPost call example 2](/images/phi4/image01-5.png)
+![ApiPost call example 1](/images/phi4/image01-4.webp)
+![ApiPost call example 2](/images/phi4/image01-5.webp)

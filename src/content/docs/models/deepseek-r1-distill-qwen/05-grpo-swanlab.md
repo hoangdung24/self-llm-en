@@ -11,7 +11,7 @@ Let me get straight to the point. Let us start!
 
 The test environment for this article is a single A100 with 80GB of GPU memory. You can switch to models with different parameter counts as needed. In our tests, 4B with 24G of GPU memory is enough!
 The framework we use is Unsloth.
-![Unsloth logo and overview](/images/deepseek-r1-distill-qwen/05-1.png)
+![Unsloth logo and overview](/images/deepseek-r1-distill-qwen/05-1.webp)
 Unsloth is a framework that focuses heavily on saving resources. It pushes resource savings to the limit. Specifically, Unsloth can make fine-tuning of large language models such as Llama-3, Mistral, Phi-4, and Gemma 2 times faster, with 70% less memory use, and no drop in accuracy!
 The official documentation is very complete. It guides you in detail on how to train your own custom model. It covers the basics, including how to install and update Unsloth, how to create a dataset, and how to run and deploy a model. Unsloth makes it very easy to train a model like Llama 3 locally or on platforms such as Google Colab and Kaggle. Unsloth simplifies the whole training workflow, including model loading, quantization, training, evaluation, running, saving, and exporting, plus integration with inference engines such as Ollama, llama.cpp, and vLLM.
 Unsloth works with the teams at Hugging Face, Google, and Meta on a regular basis to fix bugs in LLM training and models. So when you train with Unsloth or use a model trained with it, you can expect the most accurate results. Unsloth is highly customizable. It lets you change things such as the chat template or the dataset format. Unsloth also provides prebuilt scripts for vision, text to speech (TTS), BERT, reinforcement learning (RL), and more! In addition, Unsloth supports all training methods and all Transformer-based models.
@@ -721,7 +721,7 @@ if False:
 
 #### GRPO stage
 
-![GRPO training run tracked in SwanLab](/images/deepseek-r1-distill-qwen/05-3.png)
+![GRPO training run tracked in SwanLab](/images/deepseek-r1-distill-qwen/05-3.webp)
 After 400 steps, the loss changes clearly.
 
 ## Tutorial summary

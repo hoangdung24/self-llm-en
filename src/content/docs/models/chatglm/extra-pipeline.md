@@ -48,7 +48,7 @@ uv pip install -r requirements.txt
 1. Open jupyter and switch the ipykernel. Select the new environment we created.
 
 <div align='center'>
-    <img src="/images/chatglm/extra-images/image-1.png" alt="Screenshot of switching the Jupyter ipykernel to the new environment" width="90%">
+    <img src="/images/chatglm/extra-images/image-1.webp" alt="Screenshot of switching the Jupyter ipykernel to the new environment" width="90%">
     <p>1.jpg</p>
 </div>
 
@@ -63,7 +63,7 @@ model_dir = snapshot_download('ZhipuAI/chatglm3-6b', cache_dir='/root/autodl-tmp
 ```
 
 <div align='center'>
-    <img src="/images/chatglm/extra-images/image-2.png" alt="Screenshot of the model download in progress" width="90%">
+    <img src="/images/chatglm/extra-images/image-2.webp" alt="Screenshot of the model download in progress" width="90%">
     <p>2.jpg</p>
 </div>
 
@@ -100,7 +100,7 @@ print("模型加载完成！")
 ```
 
 <div align='center'>
-    <img src="/images/chatglm/extra-images/image-3.png" alt="Screenshot of the tokenizer and model loading" width="90%">
+    <img src="/images/chatglm/extra-images/image-3.webp" alt="Screenshot of the tokenizer and model loading" width="90%">
     <p>3.jpg</p>
 </div>
 
@@ -129,7 +129,7 @@ print(f"ChatGLM: {response}")
 ```
 
 <div align='center'>
-    <img src="/images/chatglm/extra-images/image-4.png" alt="Screenshot of the multi-turn chat test results" width="90%">
+    <img src="/images/chatglm/extra-images/image-4.webp" alt="Screenshot of the multi-turn chat test results" width="90%">
     <p>4.jpg</p>
 </div>
 
@@ -228,7 +228,7 @@ curl -X POST http://localhost:6006 -H "Content-Type: application/json" -d '{
 ```
 
 <div align='center'>
-    <img src="/images/chatglm/extra-images/image-5.png" alt="Screenshot of the curl request to the FastAPI service" width="90%">
+    <img src="/images/chatglm/extra-images/image-5.webp" alt="Screenshot of the curl request to the FastAPI service" width="90%">
     <p>5.jpg</p>
 </div>
 
@@ -237,7 +237,7 @@ curl -X POST http://localhost:6006 -H "Content-Type: application/json" -d '{
 The service returns the status below:
 
 <div align='center'>
-    <img src="/images/chatglm/extra-images/image-6.png" alt="Screenshot of the FastAPI service response" width="90%">
+    <img src="/images/chatglm/extra-images/image-6.webp" alt="Screenshot of the FastAPI service response" width="90%">
     <p>6.jpg</p>
 </div>
 
@@ -263,7 +263,7 @@ vim web_demo_streamlit.py
 Change MODEL_PATH and TOKENIZER_PATH to: '/root/autodl-tmp/ZhipuAI/chatglm3-6b'
 
 <div align='center'>
-    <img src="/images/chatglm/extra-images/image-7.png" alt="Screenshot of editing the model path in web_demo_streamlit.py" width="90%">
+    <img src="/images/chatglm/extra-images/image-7.webp" alt="Screenshot of editing the model path in web_demo_streamlit.py" width="90%">
     <p>7.jpg</p>
 </div>
 
@@ -274,7 +274,7 @@ streamlit run web_demo_streamlit.py --server.address 127.0.0.1 --server.port 600
 ```
 
 <div align='center'>
-    <img src="/images/chatglm/extra-images/image-8.png" alt="Screenshot of the running streamlit chat application" width="90%">
+    <img src="/images/chatglm/extra-images/image-8.webp" alt="Screenshot of the running streamlit chat application" width="90%">
     <p>8.jpg</p>
 </div>
 
@@ -282,7 +282,7 @@ streamlit run web_demo_streamlit.py --server.address 127.0.0.1 --server.port 600
 In AutoDL, you need to map the interface to the local machine through the custom service of the instance. See the steps below:
 
 <div align='center'>
-    <img src="/images/chatglm/extra-images/image-9.png" alt="Screenshot of mapping the AutoDL custom service port" width="90%">
+    <img src="/images/chatglm/extra-images/image-9.webp" alt="Screenshot of mapping the AutoDL custom service port" width="90%">
     <p>9.jpg</p>
 </div>
 
@@ -290,7 +290,7 @@ In AutoDL, you need to map the interface to the local machine through the custom
 Access the demo locally through http://localhost:6006. The result is below:
 
 <div align='center'>
-    <img src="/images/chatglm/extra-images/image-10.png" alt="Screenshot of the chat demo in the local browser" width="90%">
+    <img src="/images/chatglm/extra-images/image-10.webp" alt="Screenshot of the chat demo in the local browser" width="90%">
     <p>10.jpg</p>
 </div>
 
@@ -315,7 +315,7 @@ git clone https://github.com/datawhalechina/hugging-llm.git
 ```
 
 <div align='center'>
-    <img src="/images/chatglm/extra-images/image-11.png" alt="Screenshot of cloning the knowledge base repositories" width="90%">
+    <img src="/images/chatglm/extra-images/image-11.webp" alt="Screenshot of cloning the knowledge base repositories" width="90%">
     <p>11.jpg</p>
 </div>
 
@@ -351,7 +351,7 @@ except Exception as e:
 ```
 
 <div align='center'>
-    <img src="/images/chatglm/extra-images/image-12.png" alt="Screenshot of the environment verification test result" width="90%">
+    <img src="/images/chatglm/extra-images/image-12.webp" alt="Screenshot of the environment verification test result" width="90%">
     <p>12.jpg</p>
 </div>
 
@@ -530,7 +530,7 @@ print(f"向量化的文本块数量: {len(split_docs)}")
 ```
 
 <div align='center'>
-    <img src="/images/chatglm/extra-images/image-13.png" alt="Screenshot of the vector database build output" width="90%">
+    <img src="/images/chatglm/extra-images/image-13.webp" alt="Screenshot of the vector database build output" width="90%">
     <p>13.jpg</p>
 </div>
 
@@ -540,7 +540,7 @@ In the end it loaded 450 documents and 25768 text chunks. Each document was spli
 `Failed to send telemetry event` is only a version compatibility warning from ChromaDB when it tries to send usage statistics. The important point is that the vector database itself works normally.
 
 <div align='center'>
-    <img src="/images/chatglm/extra-images/image-14.png" alt="Screenshot of the ChromaDB telemetry warning message" width="90%">
+    <img src="/images/chatglm/extra-images/image-14.webp" alt="Screenshot of the ChromaDB telemetry warning message" width="90%">
     <p>14.jpg</p>
 </div>
 
@@ -666,7 +666,7 @@ if __name__ == "__main__":
 ```
 
 <div align='center'>
-    <img src="/images/chatglm/extra-images/image-15.png" alt="Screenshot of the retrieval QA chain test output" width="90%">
+    <img src="/images/chatglm/extra-images/image-15.webp" alt="Screenshot of the retrieval QA chain test output" width="90%">
     <p>15.jpg</p>
 </div>
 
@@ -867,7 +867,7 @@ if __name__ == "__main__":
 ```
 
 <div align='center'>
-    <img src="/images/chatglm/extra-images/image-16.png" alt="Screenshot of the LoRA training output" width="90%">
+    <img src="/images/chatglm/extra-images/image-16.webp" alt="Screenshot of the LoRA training output" width="90%">
     <p>16.jpg</p>
 </div>
 
@@ -928,7 +928,7 @@ for question in test_questions:
 ```
 
 <div align='center'>
-    <img src="/images/chatglm/extra-images/image-17.png" alt="Screenshot of the Zhenhuan model test after LoRA fine-tuning" width="90%">
+    <img src="/images/chatglm/extra-images/image-17.webp" alt="Screenshot of the Zhenhuan model test after LoRA fine-tuning" width="90%">
     <p>17.jpg</p>
 </div>
 
@@ -961,20 +961,20 @@ streamlit run main.py --server.port 6006
 ```
 
 <div align='center'>
-    <img src="/images/chatglm/extra-images/image-18.png" alt="Screenshot of starting the Code Interpreter streamlit service" width="90%">
+    <img src="/images/chatglm/extra-images/image-18.webp" alt="Screenshot of starting the Code Interpreter streamlit service" width="90%">
     <p>18.jpg</p>
 </div>
 
 The running interface is:
 
 <div align='center'>
-    <img src="/images/chatglm/extra-images/image-19.png" alt="Screenshot of the Code Interpreter running interface" width="90%">
+    <img src="/images/chatglm/extra-images/image-19.webp" alt="Screenshot of the Code Interpreter running interface" width="90%">
     <p>19.jpg</p>
 </div>
 
 Switch to Code Interpreter mode and ask a question. It can run the code and generate the result:
 
 <div align='center'>
-    <img src="/images/chatglm/extra-images/image-20.png" alt="Screenshot of the Code Interpreter generating a code result" width="90%">
+    <img src="/images/chatglm/extra-images/image-20.webp" alt="Screenshot of the Code Interpreter generating a code result" width="90%">
     <p>20.jpg</p>
 </div>

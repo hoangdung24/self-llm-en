@@ -144,4 +144,4 @@ streamlit run chatBot.py --server.address 127.0.0.1 --server.port 6006
 
 Open the link http://localhost:6006/ in your local browser to see the deployed `WebDemo` chat interface. The result looks like this:
 
-![Streamlit chat WebDemo running in the browser](/images/deepseek-r1-distill-qwen/03-1.png)
+![Streamlit chat WebDemo running in the browser](/images/deepseek-r1-distill-qwen/03-1.webp)

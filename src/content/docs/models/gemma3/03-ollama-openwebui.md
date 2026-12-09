@@ -108,8 +108,8 @@ Open a browser and visit http://localhost:6006 to open Open WebUI.
 
 After you start the Ollama service and run the gemma 3-4b model, Open WebUI detects the Ollama service automatically and calls the gemma 3-4b model automatically.
 
-![Open WebUI detecting the Ollama service](/images/gemma3/03-1.png)
+![Open WebUI detecting the Ollama service](/images/gemma3/03-1.webp)
 
 ## Test the gemma 3-4b model
 
-![Testing the gemma 3-4b model in Open WebUI](/images/gemma3/03-2.png)
+![Testing the gemma 3-4b model in Open WebUI](/images/gemma3/03-2.webp)

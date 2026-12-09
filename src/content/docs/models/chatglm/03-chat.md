@@ -7,7 +7,7 @@ description: "Run the ChatGLM3-6B web demo with Streamlit on AutoDL and map port
 
 On the [autodl](https://www.autodl.com/) platform, rent a GPU machine such as a 3090 with 24G of VRAM. Select the image `PyTorch` --> `2.0.0` --> `3.8(ubuntu20.04)` --> `11.8` as shown below.
 
-![Screenshot of the image selection on AutoDL](/images/chatglm/image-1.png)
+![Screenshot of the image selection on AutoDL](/images/chatglm/image-1.webp)
 
 Next, open the `JupyterLab` of the server you just rented. Open its terminal to start environment setup, model download, and demo execution.
 
@@ -66,7 +66,7 @@ unset http_proxy && unset https_proxy
 
 Change the code path. In `/root/autodl-tmp/ChatGLM3/basic_demo/web_demo2.py`, replace the model on line 13 with the local `/root/autodl-tmp/ZhipuAI/chatglm3-6b`.
 
-![Screenshot of the model path to change in web_demo2.py](/images/chatglm/image-2.png)
+![Screenshot of the model path to change in web_demo2.py](/images/chatglm/image-2.webp)
 
 
 ## Demo Run
@@ -89,4 +89,4 @@ Map the `autodl` port to the local [http://localhost:6006](http://localhost:6006
 
 Note: the model loads only after you open the `http://localhost:6006` page in the browser, as shown below:
 
-![Screenshot of the running ChatGLM3-6B web demo](/images/chatglm/image-3.png)
+![Screenshot of the running ChatGLM3-6B web demo](/images/chatglm/image-3.webp)

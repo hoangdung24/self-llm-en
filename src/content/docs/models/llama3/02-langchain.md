@@ -9,7 +9,7 @@ Rent a GPU machine with 24G of VRAM, such as a 3090, on the Autodl platform. Sel
 
 Next, open the JupyterLab of the server you just rented, and open a terminal in it to start environment setup, model download, and the run demo.
 
-![Screenshot of the machine configuration options](/images/llama3/image-1.png)
+![Screenshot of the machine configuration options](/images/llama3/image-1.webp)
 
 Switch the pip source to speed up the download and install the dependency packages.
 
@@ -111,4 +111,4 @@ llm = LLaMA3_LLM(mode_name_or_path = "/root/autodl-tmp/LLM-Research/Meta-Llama-3
 llm("你是谁")
 ```
 
-![Screenshot of the custom LLM class responding to a prompt](/images/llama3/image-2.png)
+![Screenshot of the custom LLM class responding to a prompt](/images/llama3/image-2.webp)

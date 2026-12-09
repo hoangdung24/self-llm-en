@@ -5,7 +5,7 @@ description: "Fine-tune Phi-4 with LoRA for named entity recognition and monitor
 
 This section briefly introduces how to fine-tune the Phi-4 model with LoRA based on frameworks such as transformers and peft, and how to apply it to a named entity recognition (NER) task. We also use [SwanLab](https://github.com/swanhubx/swanlab) to monitor the training process and evaluate the model performance.
 
-![](/images/phi4/image05-9.png)
+![](/images/phi4/image05-9.webp)
 
 LoRA is an efficient fine-tuning method. For a deep look at its principles, see the blog post: [Zhihu | LoRA in simple terms](https://zhuanlan.zhihu.com/p/650197598).
 
@@ -39,7 +39,7 @@ This tutorial provides a [nodebook](04-Phi-4-Lora.ipynb) file in the same direct
 
 Named entity recognition (NER) is an NLP technique. It mainly identifies and classifies important information (keywords) mentioned in text. These entities can be person names, place names, organization names, dates, times, currency values, and so on. The goal of NER is to convert unstructured information in text into structured information, so that a computer can understand and process it more easily.
 
-![NER example](/images/phi4/image05-1.png)
+![NER example](/images/phi4/image05-1.webp)
 
 NER is also a very practical technique. It has wide applications in many fields, including internet data annotation, search engines, recommendation systems, knowledge graphs, and healthcare.
 
@@ -47,7 +47,7 @@ NER is also a very practical technique. It has wide applications in many fields,
 
 ## SwanLab introduction
 
-![SwanLab logo](/images/phi4/image05-2.png)
+![SwanLab logo](/images/phi4/image05-2.webp)
 
 SwanLab is an open-source model training recording tool. People often call it "the Chinese version of Weights&Biases + Tensorboard". SwanLab targets AI researchers and provides training visualization, automatic log recording, hyperparameter recording, experiment comparison, and multi-person collaboration. On SwanLab, researchers can find training problems from intuitive visualization charts, compare multiple experiments to find research inspiration, and break down team communication barriers through online link sharing and organization-based multi-person collaborative training.
 
@@ -102,7 +102,7 @@ pip install swanlab==0.4.3  # For monitoring the training process and evaluating
 
 This section uses the [few_shot_ner_sft](https://huggingface.co/datasets/qgyd2021/few_shot_ner_sft) dataset on HuggingFace. This dataset is mainly used to train named entity recognition models.
 
-![few_shot_ner_sft dataset](/images/phi4/image05-3.png)
+![few_shot_ner_sft dataset](/images/phi4/image05-3.webp)
 
 few_shot_ner_sft is made of hundreds of thousands of records from different sources and of different types. It should be the most complete Chinese NER dataset I have seen.
 
@@ -134,7 +134,7 @@ The Chinese above means: Input is a medical sentence about a heart condition; th
 
 Now we download the dataset to the local directory. To download, go to [qgyd2021/few_shot_ner_sft - huggingface](https://huggingface.co/datasets/qgyd2021/few_shot_ner_sft/tree/main/data) and download cmeee.jsonl to the project root directory:
 
-![Download cmeee.jsonl](/images/phi4/image05-4.png)
+![Download cmeee.jsonl](/images/phi4/image05-4.webp)
 
 <br>
 
@@ -198,7 +198,7 @@ trainer = Trainer(
 
 The first time you use SwanLab you must register an account on the [official site](https://swanlab.cn/), then copy your API Key from the [user settings](https://swanlab.cn/settings) page. When training starts and prompts for login, paste it. You do not need to log in again later:
 
-![Copy the API Key from user settings](/images/phi4/image05-5.png)
+![Copy the API Key from user settings](/images/phi4/image05-5.webp)
 
 <br>
 
@@ -431,7 +431,7 @@ swanlab.finish()
 
 When you see the progress bar below, training has started:
 
-![Training progress bar](/images/phi4/image05-6.png)
+![Training progress bar](/images/phi4/image05-6.webp)
 
 <br>
 
@@ -443,11 +443,11 @@ View the final training result on SwanLab:
 
 You can see that after 1 epoch, the loss of the fine-tuned Phi-4 dropped to a good level.
 
-![Training loss curve](/images/phi4/image05-7.png)
+![Training loss curve](/images/phi4/image05-7.webp)
 
 You can see that on some test samples, the fine-tuned Phi-4 gives accurate NER results:
 
-![NER prediction examples](/images/phi4/image05-8.png)
+![NER prediction examples](/images/phi4/image05-8.webp)
 
 At this point you have finished the Phi-4 Lora fine-tuning training. If you want to strengthen the fine-tuning effect, you can try to increase the amount of training data.
 

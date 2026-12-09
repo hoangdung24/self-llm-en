@@ -130,21 +130,21 @@ Open a new bash window, which is a terminal. Run the `python eval_api.py` comman
 
 Wait about 3 minutes and the evaluation finishes. The console output is shown below:
 
-![](/images/qwen3/04-01.png)
+![](/images/qwen3/04-01.webp)
 
 The result may have error, because we set temperature to 1.0 in the task config. A smaller value may give a more accurate result.
 The score of the model is good. The evaluation files are saved in `/root/autodl-tmp/outputs/Qwen3-8B/20250502_002809/reviews/Qwen3-8B`.
 
-![](/images/qwen3/04-02.png)
+![](/images/qwen3/04-02.webp)
 
 ## EvalScope introduction:
 
 - EvalScope supports several model evaluation backends, including OpenAI API, OpenCompass, VLMEvalKit, and RAGEval.
 
-![](/images/qwen3/04-03.png)
+![](/images/qwen3/04-03.webp)
 
 - EvalScope also supports custom evaluation tasks and datasets, and many evaluation metrics.
 
-![](/images/qwen3/04-04.png)
+![](/images/qwen3/04-04.webp)
 
 Model evaluation is key to verify and optimize large models. Through evaluation, we learn the performance, ability limits, and possible problems of a model. This makes sure that its behavior in real use meets the expectation, and it drives continuous improvement. Evaluation also checks the fairness and safety of a model, improves the user experience, and gives objective grounds for comparison between models. In the end, the evaluation results give key data for later version iterations. This protects the reliability and effectiveness of the model in real scenarios.

@@ -3,11 +3,11 @@ title: "Qwen3-1.7B Medical Reasoning Dialogue Fine-Tuning"
 description: "Full-parameter fine-tune Qwen3-1.7B on a medical dataset for DeepSeek R1 style reasoning replies, tracked with SwanLab."
 ---
 
-![Qwen3 banner](/images/qwen3/09-01.png)
+![Qwen3 banner](/images/qwen3/09-01.webp)
 
 [Qwen3](https://www.modelscope.cn/models?name=qwen3&page=1) is a recently open-sourced large language model from the Alibaba Tongyi Lab. At release it topped the open-source LLM leaderboard. The Qwen model series also passed LLaMA to become the most popular open-source LLM on HuggingFace.
 
-![Qwen3 ranking](/images/qwen3/09-02.png)
+![Qwen3 ranking](/images/qwen3/09-02.webp)
 
 Whether for research study or for deployment, Qwen is becoming one of the best options for developers.
 
@@ -33,7 +33,7 @@ Large model full-parameter fine-tuning updates and optimizes **all parameters** 
 
 This method backpropagates gradients through the **entire model weights** (including the low-level word embeddings, the middle feature extraction layers, and the top task adaptation layers) on the downstream task data. This makes the whole model fit the new task. **Compared with fine-tuning only some parameters**, full-parameter fine-tuning uses the generalization ability of the pretrained model more fully and adapts deeply to the specific task. **It usually performs better when the data differs a lot or the task is more complex.**
 
-![Full-parameter fine-tuning](/images/qwen3/09-03.png)
+![Full-parameter fine-tuning](/images/qwen3/09-03.webp)
 
 However, full-parameter fine-tuning often needs more compute and storage, and it has an **overfitting risk** (especially on small datasets). In practice, people often combine learning rate adjustment, parameter group optimization, or regularization to reduce these problems.
 
@@ -75,7 +75,7 @@ This case uses the [delicate_medical_r1_data](https://modelscope.cn/datasets/kri
 
 The dataset has more than 2000 rows. Each row has six columns: Instruction, question, think, answer, metrics:
 
-![Dataset columns](/images/qwen3/09-04.png)
+![Dataset columns](/images/qwen3/09-04.webp)
 
 Here we take only the three columns `question`, `think`, `answer`:
 
@@ -168,8 +168,8 @@ We use SwanLab to monitor the whole training process and evaluate the final mode
 
 SwanLab is an open-source, light AI model training tracking and visualization tool for AI and deep learning developers. It gives a platform to track, log, compare, and collaborate on experiments. It is often called "China's Weights & Biases + Tensorboard". SwanLab supports both cloud and offline use, and it fits more than 30 AI training frameworks, from PyTorch, Transformers, and Lightning to LLaMA Factory and veRL.
 
-![SwanLab overview one](/images/qwen3/09-05.png)
-![SwanLab overview two](/images/qwen3/09-06.png)
+![SwanLab overview one](/images/qwen3/09-05.webp)
+![SwanLab overview two](/images/qwen3/09-06.webp)
 
 Here we use the SwanLab and Transformers integration directly. For more usage, see the [official docs](https://link.zhihu.com/?target=https%3A//docs.swanlab.cn/zh/guide_cloud/integration/integration-huggingface-transformers.html):
 
@@ -187,7 +187,7 @@ trainer = Trainer(..., args=args)
 
 If you use SwanLab for the first time, register an account at [https://swanlab.cn](https://link.zhihu.com/?target=https%3A//swanlab.cn/), copy your API Key on the user settings page, then at the start of training choose 【2】 and paste it in:
 
-![SwanLab API Key login](/images/qwen3/09-07.png)
+![SwanLab API Key login](/images/qwen3/09-07.webp)
 
 
 ## 5. Full code
@@ -378,20 +378,20 @@ swanlab.finish()
 
 The progress bar below means training started:
 
-![Training progress bar](/images/qwen3/09-08.png)
+![Training progress bar](/images/qwen3/09-08.webp)
 
 
 ## 6. Training result demo
 
 Check the final training result on SwanLab:
 
-![Training result on SwanLab](/images/qwen3/09-09.png)
+![Training result on SwanLab](/images/qwen3/09-09.webp)
 
 You can see that the core metrics to watch are train loss and eval loss. There are also 3 LLM generation test results logged when training finishes.
 
 Let us analyze. Use the **"Create line chart"** feature to put train loss and eval loss on one chart:
 
-![Train loss and eval loss on one chart](/images/qwen3/09-10.png)
+![Train loss and eval loss on one chart](/images/qwen3/09-10.webp)
 
 
 Blue is train loss and green is eval loss. You can see the classic **overfitting** behavior: train loss drops in steps at each epoch change, while val loss drops in the first epoch but rises in the second. This matches the classic machine learning definition of overfitting.
@@ -402,9 +402,9 @@ This also shows that at the scale of 2000 rows, full-parameter fine-tuning for 1
 
 So next let us look at the model generation result:
 
-![Model generation result one](/images/qwen3/09-11.png)
+![Model generation result one](/images/qwen3/09-11.webp)
 
-![Model generation result two](/images/qwen3/09-12.png)
+![Model generation result two](/images/qwen3/09-12.webp)
 
 You can see that the fine-tuned model clearly has a thinking process, and it **adds think tags** before and after the thinking process.
 

@@ -169,7 +169,7 @@ The RL principle can be learned with very little effort. This is a double win. L
 
 ## Unsloth - the best framework for learning from zero!
 
-![Unsloth banner](/images/qwen3/10-01.png)
+![Unsloth banner](/images/qwen3/10-01.webp)
 **Official docs:** https://docs.unsloth.ai/
 **Github:** https://github.com/unslothai/unsloth
 Unsloth is a framework that stresses resource savings to the limit. Specifically, Unsloth can make the fine-tuning of large language models such as Llama-3, Mistral, Phi-4, and Gemma 2 times faster with 70% less memory, with no drop in accuracy.
@@ -225,7 +225,7 @@ model = FastLanguageModel.get_peft_model(
 )
 ```
 
-![Model loaded with FastLanguageModel](/images/qwen3/10-02.png)
+![Model loaded with FastLanguageModel](/images/qwen3/10-02.webp)
 **Set the CoT thinking template [the path to give the model thinking ability]**
 
 ```Python
@@ -377,7 +377,7 @@ trainer.train()
 ```
 
 **SFT stage output**
-![SFT stage output](/images/qwen3/10-03.png)
+![SFT stage output](/images/qwen3/10-03.webp)
 
 ```Python
 # Build the input prompt, taking the first two messages (usually system + user)
@@ -455,7 +455,7 @@ match_format.findall(
 # The output should be: ["2"]
 ```
 
-![Regex format match output](/images/qwen3/10-04.png)
+![Regex format match output](/images/qwen3/10-04.webp)
 **Reward function part**
 
 ```Python
@@ -715,7 +715,7 @@ trainer = GRPOTrainer(
 )
 ```
 
-![GRPO training start](/images/qwen3/10-05.png)
+![GRPO training start](/images/qwen3/10-05.webp)
 **Call the model after training**
 
 ```Python
@@ -840,7 +840,7 @@ if False:
 
 ## Swanlab
 
-![SwanLab overview](/images/qwen3/10-06.png)
+![SwanLab overview](/images/qwen3/10-06.webp)
 
 > ++[SwanLab](https://github.com/swanhubx/swanlab)++ is an open-source model training logging tool for AI researchers. It gives training visualization, automatic logging, hyperparameter logging, experiment comparison, and multi-person collaboration. On `SwanLab`, a researcher can find training problems from clear visual charts, compare several experiments for research ideas, and share an online link and run multi-person training based on an organization. This breaks down team communication barriers.
 
@@ -923,11 +923,11 @@ training_args = GRPOConfig(
 
 #### SFT stage
 
-![SFT stage run log](/images/qwen3/10-07.png)
+![SFT stage run log](/images/qwen3/10-07.webp)
 
 #### GRPO stage
 
-![GRPO stage run log](/images/qwen3/10-08.png)
+![GRPO stage run log](/images/qwen3/10-08.webp)
 After 400 steps the loss changes clearly.
 
 # Summary

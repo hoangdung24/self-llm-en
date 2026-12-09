@@ -231,7 +231,7 @@ python api.py
 
 When loading finishes, the message below means success.
 
-![FastAPI service started successfully](/images/gemma3/01-1.png)
+![FastAPI service started successfully](/images/gemma3/01-1.webp)
 
 The service runs on port 6006 by default and is called with the POST method. You can call it with curl, as shown below:
 
@@ -279,7 +279,7 @@ The returned value is shown below:
 	"tokens_generated": 364
 }
 ```
-![The result of the image description request](/images/gemma3/01-2.png)
+![The result of the image description request](/images/gemma3/01-2.webp)
 
 ## The message types that are supported
 

@@ -14,11 +14,11 @@ InternLM2 is the second generation of the Shusheng Puyu large model. It releases
 
 Rent a machine with a 3090 or similar GPU with 24G of memory on the Autodl platform. In the image selection, choose PyTorch-->2.0.0-->3.8(ubuntu20.04)-->11.8, as shown below.
 
-![Screenshot of the machine configuration options](/images/internlm2/3-1.png)
+![Screenshot of the machine configuration options](/images/internlm2/3-1.webp)
 
 Next, open the JupyterLab of the server you just rented, and create a new `Internlm2-7b-chat-web.ipynb` file.
 
-![Screenshot of creating the notebook file](/images/internlm2/3-2.png)
+![Screenshot of creating the notebook file](/images/internlm2/3-2.webp)
 
 Change the pip source and install the dependency packages. Write the code below in the ipynb file and click run.
 
@@ -74,7 +74,7 @@ from modelscope import snapshot_download
 model_dir = snapshot_download('Shanghai_AI_Laboratory/internlm2-chat-7b', cache_dir='/root/autodl-tmp', revision='master')
 ```
 
-![Screenshot of the model download code block](/images/internlm2/3-3.png)
+![Screenshot of the model download code block](/images/internlm2/3-3.webp)
 
 ## Code preparation
 
@@ -93,7 +93,7 @@ git clone https://github.com/InternLM/InternLM.git
 unset http_proxy && unset https_proxy
 ```
 
-![Screenshot of cloning the InternLM source code](/images/internlm2/3-4.png)
+![Screenshot of cloning the InternLM source code](/images/internlm2/3-4.webp)
 
 ### Install dependencies
 
@@ -108,7 +108,7 @@ pip install -r requirements.txt
 
 In `/root/autodl-tmp/InternLM/chat/web_demo.py`, replace the model on line 183 and line 186 with the local path `/root/autodl-tmp/Shanghai_AI_Laboratory/internlm2-chat-7b`.
 
-![Screenshot of editing the model path in web_demo.py](/images/internlm2/3-5.png)
+![Screenshot of editing the model path in web_demo.py](/images/internlm2/3-5.webp)
 
 After you finish the edit, start the `web_demo.py` file.
 
@@ -118,7 +118,7 @@ cd /root/autodl-tmp/InternLM/
 streamlit run ./chat/web_demo.py
 ```
 
-![Screenshot of starting the web_demo.py file](/images/internlm2/3-6.png)
+![Screenshot of starting the web_demo.py file](/images/internlm2/3-6.webp)
 
 Now we use ssh port forwarding to map the service started on `autodl` to a local port. Use the commands below. Open `powershell` on your local machine.
 
@@ -127,8 +127,8 @@ ssh -CNg -L 8501:127.0.0.1:8501 -p 【你的autodl机器的ssh端口】 root@[�
 ssh -CNg -L 8501:127.0.0.1:8501 -p 36494 root@region-45.autodl.pro
 ```
 
-![Screenshot of the ssh port forwarding command](/images/internlm2/3-7.png)
+![Screenshot of the ssh port forwarding command](/images/internlm2/3-7.webp)
 
 After the model loads, you can chat with InternLM2-Chat-7B, as shown below:
 
-![Screenshot of the chat with InternLM2-Chat-7B](/images/internlm2/3-8.png)
+![Screenshot of the chat with InternLM2-Chat-7B](/images/internlm2/3-8.webp)

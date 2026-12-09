@@ -7,7 +7,7 @@ description: "Deploy ChatGLM3-6B as a FastAPI service on AutoDL and call it with
 
 On the [autodl](https://www.autodl.com/) platform, rent a GPU machine such as a 3090 with 24G of VRAM. Select the image `PyTorch` --> `1.11.0` --> `3.8(ubuntu20.04)` --> `11.3` as shown below.
 
-![Screenshot of the image selection on AutoDL](/images/chatglm/image-1.png)
+![Screenshot of the image selection on AutoDL](/images/chatglm/image-1.webp)
 
 Next, open the `JupyterLab` of the server you just rented. Open its terminal to start environment setup, model download, and demo execution.
 
@@ -132,7 +132,7 @@ curl -X POST "http://127.0.0.1:6006" \
 ```
 The example call result is shown below.
 
-![Screenshot of the curl call result](/images/chatglm/image-7.png)
+![Screenshot of the curl call result](/images/chatglm/image-7.webp)
 
 You can also call it with the requests library in Python, as shown below:
 
@@ -162,4 +162,4 @@ The returned value is shown below:
 ```
 The call result is shown below.
 
-![Screenshot of the Python requests call result](/images/chatglm/image-8.png)
+![Screenshot of the Python requests call result](/images/chatglm/image-8.webp)

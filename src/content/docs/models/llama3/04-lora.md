@@ -12,7 +12,7 @@ This tutorial provides a [nodebook](https://github.com/datawhalechina/self-llm/b
 Rent a GPU machine with 24G of VRAM, such as a 3090, on the Autodl platform. Select the image `PyTorch-->2.1.0-->3.10(ubuntu22.04)-->12.1` as shown below.
 Next, open the JupyterLab of the server you just rented, and open a terminal in it to start environment setup, model download, and the run demo.
 
-![Screenshot of the machine configuration options](/images/llama3/image-1.png)
+![Screenshot of the machine configuration options](/images/llama3/image-1.webp)
 
 ## Environment configuration
 

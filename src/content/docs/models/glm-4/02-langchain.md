@@ -99,4 +99,4 @@ llm = ChatGLM4_LLM(mode_name_or_path="/root/autodl-tmp/ZhipuAI/glm-4-9b-chat", g
 print(llm.invoke("你是谁"))
 ```
 
-![The model returns a reply](/images/glm-4/image02-1.png)
+![The model returns a reply](/images/glm-4/image02-1.webp)

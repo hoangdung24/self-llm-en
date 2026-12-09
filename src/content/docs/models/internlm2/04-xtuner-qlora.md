@@ -41,7 +41,7 @@ Rent a machine with a 3090 or similar GPU with 24G of memory on the autodl platf
 
 Next, open the JupyterLab of the server you just rented, and open a terminal to start environment setup, model download, and the run demo.
 
-![Screenshot of the machine configuration options](/images/internlm2/1.png)
+![Screenshot of the machine configuration options](/images/internlm2/1.webp)
 
 ### Create the working directory
 
@@ -87,7 +87,7 @@ from modelscope import snapshot_download
 model_dir = snapshot_download('Shanghai_AI_Laboratory/internlm2-chat-7b', cache_dir='/root/autodl-tmp', revision='master')
 ```
 
-![Screenshot of the model download code block](/images/internlm2/3-3.png)
+![Screenshot of the model download code block](/images/internlm2/3-3.webp)
 
 ### Install XTuner
 
@@ -103,7 +103,7 @@ xtuner help
 xtuner version
 ```
 
-![Screenshot of the XTuner install output](/images/internlm2/4-1.png)
+![Screenshot of the XTuner install output](/images/internlm2/4-1.webp)
 
 ## Dataset processing
 
@@ -158,7 +158,7 @@ Our base fine-tuned model is internLM2-chat-7b, so we can view which config file
 xtuner list-cfg |grep internlm2
 ```
 
-![Screenshot of the InternLM2 config list](/images/internlm2/4-2.png)
+![Screenshot of the InternLM2 config list](/images/internlm2/4-2.webp)
 
 ```bash
 # Copy the config file
@@ -213,7 +213,7 @@ dataset_map_fn=None
 xtuner train /root/autodl-tmp/ft-learn/config/internlm2_chat_7b_qlora_oasst1_e3_career_coach.py  --deepspeed deepspeed_zero2
 ```
 
-![Screenshot of the fine-tuning start](/images/internlm2/4-3.png)
+![Screenshot of the fine-tuning start](/images/internlm2/4-3.webp)
 
 After training finishes, the parameter model is stored in the `/root/work_dirs/internlm2_chat_7b_qlora_oasst1_e3_career_coach/` directory.
 
@@ -255,7 +255,7 @@ xtuner convert merge \
     --max-shard-size 2GB
 ```
 
-![Screenshot of the adapter merge output](/images/internlm2/4-4.png)
+![Screenshot of the adapter merge output](/images/internlm2/4-4.webp)
 
 ## Introduction to XTuner multi turn chat
 

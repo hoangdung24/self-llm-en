@@ -7,17 +7,17 @@ In this Qwen3 update, support for several thinking modes is one of the core high
 
 So how are the **thinking budget** and the **thinking mode switch** implemented?
 
-![Thinking budget curve](/images/qwen3/07-01.png)
+![Thinking budget curve](/images/qwen3/07-01.webp)
 
 ## Thinking budget principle
 
 On the Qwen Chat web version [chat.qwen.ai](chat.qwen.ai), the thinking budget of deep thinking is **adjustable**. The granularity is 1024 tokens, and the maximum is 38912 tokens, which is 38 * 1024 tokens, as the figure below shows.
 
-![Thinking budget adjustment](/images/qwen3/07-02.png)
+![Thinking budget adjustment](/images/qwen3/07-02.webp)
 
 Before we explain the thinking budget adjustment, let us look at an example. The figure below shows Qwen3-235B-A22B answering a question with a thinking budget of 1024 tokens. (To let Qwen3 think to 1024 tokens or more, a Markov chain related question is used here.)
 
-![Thinking budget example](/images/qwen3/07-03.png)
+![Thinking budget example](/images/qwen3/07-03.webp)
 
 In the figure above, Qwen3 stops its thinking process the moment it reaches the thinking budget limit. So it is hard not to believe that the thinking budget works like this: **count the tokens during the thinking process (after \<think\>), and when the count reaches the thinking budget limit, stop thinking at once (force a cutoff), then append \</think\> to enter the output stage**.
 

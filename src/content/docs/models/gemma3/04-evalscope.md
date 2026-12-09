@@ -95,14 +95,14 @@ run_task(task_cfg=task_cfg)
 Create a new bash window, that is, run it in the console.
 Run the `python eval_api.py` command in the console.
 Wait about 3 minutes and the evaluation finishes. The console output is shown in the image below:
-![EvalScope evaluation running in the console](/images/gemma3/04-01.png)
+![EvalScope evaluation running in the console](/images/gemma3/04-01.webp)
 The experiment result may have errors, because we set temperature to 1.0 in the evaluation task configuration. If you lower it, you may get a more precise result.
 You can see that the score of the model is good. The model evaluation files are saved in the `/root/outputs/Gemma3-4b/20250315_164601/reviews/Gemma3-4b` directory.
-![EvalScope evaluation review output](/images/gemma3/04-05.png)
+![EvalScope evaluation review output](/images/gemma3/04-05.webp)
 ## Introduction to EvalScope:
 - It supports many model evaluation backends, including OpenAI API, OpenCompass, VLMEvalKit, RAGEval, and more.
-![EvalScope supported evaluation backends](/images/gemma3/04-02.png)
+![EvalScope supported evaluation backends](/images/gemma3/04-02.webp)
 - It supports custom evaluation tasks and datasets, and many evaluation metrics.
-![EvalScope custom evaluation tasks and metrics](/images/gemma3/04-03.png)
+![EvalScope custom evaluation tasks and metrics](/images/gemma3/04-03.webp)
 
 Model evaluation is critical for validating and optimizing large models such as Gemma3-4b. Through evaluation, we can fully understand the performance, ability limits, and potential problems of the model. This makes sure that its behavior in real applications meets expectations, and it drives continuous improvement. In addition, evaluation can detect the fairness and safety of the model, improve the user experience, and provide an objective basis for comparison between different models. In the end, the evaluation results provide key data support for later version iterations, and they guarantee the reliability and effectiveness of the model in real scenarios.

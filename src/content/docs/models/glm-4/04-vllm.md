@@ -19,7 +19,7 @@ On the Autodl platform, rent a machine with a 3090 or similar GPU that has 24 GB
 
 Next, open the JupyterLab of the server you just rented. Open a terminal inside it to configure the environment, download the model, and run the demo.
 
-![](/images/glm-4/image04-1.png)
+![](/images/glm-4/image04-1.webp)
 
 Change the pip source to speed up the download, and install the dependencies.
 

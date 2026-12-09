@@ -215,7 +215,7 @@ args = TrainingArguments(
 
 ## SwanLab Overview
 
-![](/images/qwen3/05-2.png)
+![](/images/qwen3/05-2.webp)
 
 [SwanLab](https://github.com/swanhubx/swanlab) is an open-source model training logging tool for AI researchers. It gives training visualization, automatic logging, hyperparameter logging, experiment comparison, and multi-person collaboration. On `SwanLab`, a researcher can find training problems from clear visual charts, compare several experiments for research ideas, and share an online link and run multi-person training based on an organization. This breaks down team communication barriers.
 
@@ -259,7 +259,7 @@ TrainOutput(global_step=699, training_loss=2.6425710331557988, metrics={'train_r
 
 After training, open `SwanLab`. You can view the parameters logged during training and the visual training loss curve:
 
-![](/images/qwen3/05-1.png)
+![](/images/qwen3/05-1.webp)
 
 The public link for the example training log is below, for reference.
 

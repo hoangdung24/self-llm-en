@@ -136,4 +136,4 @@ print(f"{"-"*20}回答{"-"*20}")
 print(answer) # Print the answer
 ```
 
-![Example chat with the model](/images/deepseek-r1-distill-qwen/02-1.png)
+![Example chat with the model](/images/deepseek-r1-distill-qwen/02-1.webp)

@@ -212,7 +212,7 @@ VLLM_USE_MODELSCOPE=true vllm serve /root/autodl-tmp/Qwen/Qwen3-8B --served-mode
 
 After loading finishes, the message below means the server started.
 
-![Server startup log](/images/qwen3/02-01.png)
+![Server startup log](/images/qwen3/02-01.webp)
 
 - Check the current model list with the `curl` command.
 
@@ -404,4 +404,4 @@ ChatCompletion(id='chatcmpl-301a933793e44f1abc01483a52a076a4', choices=[Choice(f
 
 Also, during all the request handling above, the `API` backend prints the matching logs and statistics:
 
-![API backend logs](/images/qwen3/02-02.png)
+![API backend logs](/images/qwen3/02-02.webp)

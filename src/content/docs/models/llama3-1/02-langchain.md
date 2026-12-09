@@ -118,4 +118,4 @@ llm = LLaMA3_1_LLM(mode_name_or_path = "/root/autodl-tmp/LLM-Research/Meta-Llama
 print(llm("你好呀"))
 ```
 
-![Terminal output showing the model reply](/images/llama3-1/02-1.png)
+![Terminal output showing the model reply](/images/llama3-1/02-1.webp)

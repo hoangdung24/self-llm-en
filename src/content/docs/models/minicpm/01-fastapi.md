@@ -16,7 +16,7 @@ One 1080/2080 card can do efficient parameter fine-tuning. One 3090/4090 card ca
 ## Environment Setup
 On the autodl platform, rent a machine with a **single 3090 or similar card with 24G** of memory. Select the image PyTorch-->2.1.0-->3.10(ubuntu22.04)-->12.1 as shown below.
 Next, open the JupyterLab of the rented server and open a terminal there to start environment setup, model download, and the run demo.
-![Screenshot of the machine configuration options](/images/minicpm/image-1.png)
+![Screenshot of the machine configuration options](/images/minicpm/image-1.webp)
 
 Next, open the `JupyterLab` of the rented server and open a terminal there to start environment setup, model download, and running the `demo`.
 
@@ -122,7 +122,7 @@ cd /root/autodl-tmp
 python api.py
 ```
 When loading finishes, the message below means success.
-![Terminal output showing the API server started successfully](/images/minicpm/image-3.png)
+![Terminal output showing the API server started successfully](/images/minicpm/image-3.webp)
 
 The service deploys on port 6006 by default. Call it with POST. You can call it with curl. Use a max_length of 100. A larger value easily blows up GPU memory, and a smaller value easily gives an incomplete answer. Example:
 ```shell
@@ -130,7 +130,7 @@ curl -X POST "http://127.0.0.1:6006" \
      -H 'Content-Type: application/json' \
      -d '{"prompt": "山东省最高的山是哪座山, 它比黄山高还是矮？差距多少？"}'
 ```
-![Screenshot of the curl request and response](/images/minicpm/image-4.png)
+![Screenshot of the curl request and response](/images/minicpm/image-4.webp)
 You can also call it with the Python requests library. Example:
 ```python
 import requests

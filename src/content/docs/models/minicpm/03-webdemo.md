@@ -16,7 +16,7 @@ One 1080/2080 card can do efficient parameter fine-tuning. One 3090/4090 card ca
 ## Environment Setup
 On the autodl platform, rent a machine with a **single 3090 or similar card with 24G** of memory. Select the image PyTorch-->2.1.0-->3.10(ubuntu22.04)-->12.1 as shown below.
 Next, open the JupyterLab of the rented server and open a terminal there to start environment setup, model download, and the run demo.
-![Screenshot of the machine configuration options](/images/minicpm/image-1.png)
+![Screenshot of the machine configuration options](/images/minicpm/image-1.webp)
 
 Next, open the `JupyterLab` of the rented server and open a terminal there to start environment setup, model download, and running the `demo`.
 First `clone` the code, and turn on the academic mirror acceleration that the autodl platform includes. For details on academic mirror acceleration, see: https://www.autodl.com/docs/network_turbo/
@@ -62,12 +62,12 @@ Enter the code directory and run the demo startup script. Fill in the downloaded
 python demo/hf_based_demo.py --model_path "/root/autodl-tmp/OpenBMB/MiniCPM-2B-sft-fp32"
 ```
 When the startup succeeds, the terminal shows the output below:
-![Terminal output after the web demo starts](/images/minicpm/image-5.png)
+![Terminal output after the web demo starts](/images/minicpm/image-5.webp)
 ## Set Up Proxy Access
 On the Autodl container instance page, find Custom Service and download the matching proxy tool.
-![Screenshot of the custom service entry](/images/minicpm/image-6.png)
-![Screenshot of the proxy tool download](/images/minicpm/image-7.png)
+![Screenshot of the custom service entry](/images/minicpm/image-6.webp)
+![Screenshot of the proxy tool download](/images/minicpm/image-7.webp)
 Start the proxy tool, copy the matching ssh command and password, set the proxy port to 7860, and click Start Proxy.
-![Screenshot of the proxy settings](/images/minicpm/image-8.png)
+![Screenshot of the proxy settings](/images/minicpm/image-8.webp)
 After the proxy succeeds, click the link below to access the web-demo.
-![Screenshot of the proxy link](/images/minicpm/image-9.png)
+![Screenshot of the proxy link](/images/minicpm/image-9.webp)

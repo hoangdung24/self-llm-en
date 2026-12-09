@@ -27,7 +27,7 @@ Compared with ollama, LM Studio has a richer interface, the same strong model ec
 
 Go to the LM Studio site https://lmstudio.ai/ and click download.
 
-![Download page of the LM Studio site](/images/qwen3/03-01.png)
+![Download page of the LM Studio site](/images/qwen3/03-01.webp)
 
 To install, just follow the steps and click next.
 
@@ -39,7 +39,7 @@ Here we use Qwen3-8B as the example to install and use.
 2. Enter deepseek, find the Qwen3-8B version, and choose the green rocket model. (A short note: LM Studio recommends models based on your computer setup. A green rocket runs very smoothly. No rocket runs slowly. A red mark means it cannot run at all.)
 3. After you choose, click download in the lower right corner.
 
-![Model search for Qwen3-8B](/images/qwen3/03-02.png)![Download button for the model](/images/qwen3/03-03.png)
+![Model search for Qwen3-8B](/images/qwen3/03-02.webp)![Download button for the model](/images/qwen3/03-03.webp)
 
 ### 2.3 Offline install
 
@@ -47,11 +47,11 @@ Some users have a poor network and slow download speeds. You can use the matchin
 
 1. Find the LM Studio model storage path as shown below.
 
-![LM Studio model storage path](/images/qwen3/03-04.png)
+![LM Studio model storage path](/images/qwen3/03-04.webp)
 
 2. Create a Qwen3-8B-GGUF folder under the \lmstudio-community directory.
 
-![Create Qwen3-8B-GGUF folder](/images/qwen3/03-05.png)
+![Create Qwen3-8B-GGUF folder](/images/qwen3/03-05.webp)
 
 3. Go to ModelScope and download the matching model file. The link is below:
 
@@ -59,25 +59,25 @@ https://www.modelscope.cn/models/unsloth/Qwen3-8B-GGUF/files
 
 My computer has a 4070ti, so it can run all models. I choose the Q8 quantized file: Qwen3-8B-Q8_0.gguf. If you have 8G of VRAM, use Q4 (Qwen3-8B-Q4_K_M.gguf) or Q3 (Qwen3-8B-Q3_K_M.gguf).
 
-![Quantized model files on ModelScope](/images/qwen3/03-06.png)
+![Quantized model files on ModelScope](/images/qwen3/03-06.webp)
 
 4. Download the file and put it into the Qwen3-8B-GGUF folder.
 
-![Downloaded file in the model folder](/images/qwen3/03-07.png)
+![Downloaded file in the model folder](/images/qwen3/03-07.webp)
 
 5. Open the LM Studio interface again and you can see the model loaded successfully.
 
-![Model shows up in LM Studio](/images/qwen3/03-08.png)
+![Model shows up in LM Studio](/images/qwen3/03-08.webp)
 
 ### 2.4 Model test
 
 1. First click the yellow chat tab, then click "Select a model to load". In the dropdown, use Qwen3-8b.
 
-![Select a model to load](/images/qwen3/03-09.png)![Choose Qwen3-8b in the dropdown](/images/qwen3/03-10.png)
+![Select a model to load](/images/qwen3/03-09.webp)![Choose Qwen3-8b in the dropdown](/images/qwen3/03-10.webp)
 
 2. You can now use the Qwen3 model quickly through this chat.
 
-![Chat with the Qwen3 model](/images/qwen3/03-11.png)
+![Chat with the Qwen3 model](/images/qwen3/03-11.webp)
 
 ## 3. Call the local Qwen3 API
 
@@ -93,15 +93,15 @@ Make sure the python version is above 3.7 and install the openai library.
 
 1. Open the green terminal module, then click Setting to start the setup. Turn on Serve on Local Network.
 
-![Turn on Serve on Local Network](/images/qwen3/03-12.png)
+![Turn on Serve on Local Network](/images/qwen3/03-12.webp)
 
 2. Then select and start a model.
 
-![Select and start a model](/images/qwen3/03-13.png)
+![Select and start a model](/images/qwen3/03-13.webp)
 
 3. In the area on the right, you can see the current model name and address. You need these later.
 
-![Model name and address in the right panel](/images/qwen3/03-14.png)
+![Model name and address in the right panel](/images/qwen3/03-14.webp)
 
 ### 3.3 Open a python code editor and test the qwen3 api call
 

@@ -51,7 +51,7 @@ cd llama.cpp
 
 Download the latest precompiled files directly from [release](https://github.com/ggerganov/llama.cpp/releases/tag/b3878) to your local machine. Unzip them into the llama.cpp directory. ==**Note: please download the version compiled with CUDA. Please choose according to your own Cuda version**==
 
-![Download page for the precompiled llama.cpp files](/images/llama3-1/06-1.png)
+![Download page for the precompiled llama.cpp files](/images/llama3-1/06-1.webp)
 #### Create a Virtual Environment
 ##### Use conda
 
@@ -89,7 +89,7 @@ python convert_hf_to_gguf.py --outfile <gguf_path> <base_model_path>
 Make sure that all paths and file names are correct before you run these scripts, and that all required dependencies are installed.
 
 The log shows that the export succeeded.
-![Terminal output showing the GGUF export succeeded](/images/llama3-1/06-2.png)
+![Terminal output showing the GGUF export succeeded](/images/llama3-1/06-2.webp)
 #### Convert the LoRA Adapter
 
 Continue with the command below to run the script.
@@ -124,7 +124,7 @@ ollama create <modelname> -f my_lora_adapter.Modelfile
 ```
 Run `ollama list` again and you can see your own model.
 
-![Ollama list showing the new model](/images/llama3-1/06-3.png)
+![Ollama list showing the new model](/images/llama3-1/06-3.webp)
 
 # Summary
 

@@ -450,4 +450,4 @@ demo.launch()
 
 Wrap the code above as a run_gradio.py script and run it with the python command. This starts the knowledge base assistant Web Demo locally. It runs on port 7860 by default. Map the server port to the local port in a way similar to deployment to access it:
 
-![Screenshot of the knowledge base assistant web demo](/images/chatglm/image-9.png)
+![Screenshot of the knowledge base assistant web demo](/images/chatglm/image-9.webp)

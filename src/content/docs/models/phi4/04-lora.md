@@ -50,7 +50,7 @@ Here we use the `snapshot_download` function from `modelscope` to download the m
 
 Create a file named `model_download.py` under the `/root/autodl-tmp` path and paste the code below into it. Save the file promptly. Run `python /root/autodl-tmp/model_download.py` in the terminal to start the download. The model size is 28GB, and the download takes about 20 minutes.
 
-![Model download in progress](/images/phi4/image04-1.png)
+![Model download in progress](/images/phi4/image04-1.webp)
 
 > Note: do not run this directly in a notebook.
 
@@ -214,7 +214,7 @@ trainer = Trainer(
 )
 trainer.train()  # Start training
 ```
-![Training progress](/images/phi4/image04-2.png)
+![Training progress](/images/phi4/image04-2.webp)
 
 > Training takes about 30 minutes.
 
@@ -257,7 +257,7 @@ with torch.no_grad():
     outputs = outputs[:, inputs['input_ids'].shape[1]:]
     print(tokenizer.decode(outputs[0], skip_special_tokens=True))
 ```
-![Inference result](/images/phi4/image04-3.png)
+![Inference result](/images/phi4/image04-3.webp)
 
 > Note: change this to your own model path.
 

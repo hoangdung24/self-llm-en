@@ -128,14 +128,14 @@ streamlit run chatBot.py --server.address 127.0.0.1 --server.port 6006
 
 Click the custom service.
 
-![Custom service option in the AutoDL panel](/images/llama3-1/03-3.png)
+![Custom service option in the AutoDL panel](/images/llama3-1/03-3.webp)
 
-![Port mapping settings in the AutoDL panel](/images/llama3-1/03-4.png)
+![Port mapping settings in the AutoDL panel](/images/llama3-1/03-4.webp)
 
 Open an `ssh` connection in the local terminal and enter the password.
 
-![SSH connection command and password prompt](/images/llama3-1/03-5.png)
+![SSH connection command and password prompt](/images/llama3-1/03-5.webp)
 
 Open the link http://localhost:6006/ in your local browser. You can then see the deployed `WebDemo` chat interface. The running result looks like this:
 
-![Streamlit chat WebDemo running in the browser](/images/llama3-1/03-2.png)
+![Streamlit chat WebDemo running in the browser](/images/llama3-1/03-2.webp)

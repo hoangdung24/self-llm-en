@@ -8,7 +8,7 @@ description: "Deploy LLaMA3-8B-Instruct as a FastAPI service on AutoDL, then cal
 Rent a GPU machine with 24G of VRAM, such as a 3090, on the Autodl platform. Select the image `PyTorch-->2.1.0-->3.10(ubuntu22.04)-->12.1` as shown below.
 Next, open the JupyterLab of the server you just rented, and open a terminal in it to start environment setup, model download, and the run demo.
 
-![Screenshot of the machine configuration options](/images/llama3/image-1.png)
+![Screenshot of the machine configuration options](/images/llama3/image-1.webp)
 
 Switch the pip source to speed up the download and install the dependency packages.
 
@@ -157,7 +157,7 @@ python api.py
 
 After loading finishes, the following message means success.
 
-![Terminal output showing the API server started](/images/llama3/api_start.png)
+![Terminal output showing the API server started](/images/llama3/api_start.webp)
 
 The service deploys on port 6006 by default. You call it with the POST method. You can call it with curl, as shown below:
 
@@ -193,4 +193,4 @@ if __name__ == '__main__':
     print(get_completion('你好'))
 ```
 
-![Example output from the requests call](/images/llama3/api_resp.png)
+![Example output from the requests call](/images/llama3/api_resp.webp)

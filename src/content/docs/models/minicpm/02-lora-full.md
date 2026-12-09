@@ -20,7 +20,7 @@ Next, open the JupyterLab of the rented server and open a terminal there to star
 
 > **Note: pick a machine whose `cpu` is `intel`. An `amd` `cpu` may cause `deepspeed zero2 offload` to fail to load.**
 
-![Screenshot of the machine configuration options](/images/minicpm/image-1.png)
+![Screenshot of the machine configuration options](/images/minicpm/image-1.webp)
 
 Next, open the `JupyterLab` of the rented server and open a terminal there to start environment setup, model download, and running the `demo`.
 

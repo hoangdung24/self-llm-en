@@ -46,7 +46,7 @@ Note: On Windows you cannot create a file named `.condarc` directly. Run `conda 
 
 This step maps a port on the AutoDL server to your local machine. The example maps port `6006` to [http://localhost:6006](http://localhost:6006/). The demos in this guide use the same method.
 
-![The AutoDL port mapping dialog](/images/general-setting/端口映射.png)
+![The AutoDL port mapping dialog](/images/general-setting/端口映射.webp)
 
 ## Download model weights
 
@@ -154,8 +154,8 @@ Usually you open an issue first. The issue describes your problem or your idea, 
 
 The steps to open an issue are shown below.
 
-![The Issues tab on GitHub](/images/general-setting/Issue1.png)
-![The New issue button](/images/general-setting/Issue2.png)
+![The Issues tab on GitHub](/images/general-setting/Issue1.webp)
+![The New issue button](/images/general-setting/Issue2.webp)
 
 Fork the repository. Make your changes in your own fork. Then open a pull request from your fork to merge your changes into the original repository.
 
@@ -181,7 +181,7 @@ To delete a folder or a file, click the three dots, then click `delete`.
 
 Find your fork repository URL first.
 
-![Where to find the fork repository URL](/images/general-setting/PR5.png)
+![Where to find the fork repository URL](/images/general-setting/PR5.webp)
 
 ```shell
 git clone 'your/fork_repo_url'  # Clone to your local machine
@@ -190,7 +190,7 @@ cd /path/to/your/local/folder  # Enter your local folder
 
 Now you can add, delete, or change files in your local fork. After the changes, use `git bash`:
 
-![Running git bash](/images/general-setting/PR6.png)
+![Running git bash](/images/general-setting/PR6.webp)
 
 ```shell
 git init  # Initialize as a Git repository

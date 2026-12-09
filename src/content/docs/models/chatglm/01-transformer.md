@@ -7,7 +7,7 @@ description: "Deploy ChatGLM3-6B with Transformers on AutoDL and run a multi-tur
 
 On the [autodl](https://www.autodl.com/) platform, rent a GPU machine such as a 3090 with 24G of VRAM. Select the image `PyTorch` --> `2.0.0` --> `3.8(ubuntu20.04)` --> `11.8` as shown below.
 
-![Screenshot of the image selection on AutoDL](/images/chatglm/image-1.png)
+![Screenshot of the image selection on AutoDL](/images/chatglm/image-1.webp)
 
 Next, open the `JupyterLab` of the server you just rented. Open its terminal to start environment setup, model download, and demo execution.
 
@@ -75,4 +75,4 @@ cd /root/autodl-tmp
 python trans.py
 ```
 Watch for `loading checkpoint` in the command line, which means the model is loading. Wait for the model to finish loading and produce a reply, as shown below.
-![Screenshot of the chat reply after model loading](/images/chatglm/image-6.png)
+![Screenshot of the chat reply after model loading](/images/chatglm/image-6.webp)

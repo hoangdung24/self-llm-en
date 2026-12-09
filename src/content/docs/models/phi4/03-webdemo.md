@@ -120,4 +120,4 @@ Run the following command in the terminal to start the streamlit service. Follow
 streamlit run /root/autodl-tmp/chatBot.py --server.address 127.0.0.1 --server.port 6006
 ```
 
-![Phi-4 WebDemo chat interface](/images/phi4/image03-1.png)
+![Phi-4 WebDemo chat interface](/images/phi4/image03-1.webp)

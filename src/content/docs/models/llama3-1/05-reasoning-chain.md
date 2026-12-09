@@ -7,11 +7,11 @@ description: "Serve Llama 3.1 8B Instruct with vLLM and build a Streamlit o1-lik
 
 The **OpenAI o1** series models are large language models trained with reinforcement learning for complex reasoning. The o1 model thinks before it answers. It can produce a long internal chain of thought before it responds to the user. The o1 model does well at scientific reasoning. It ranks 89% in programming contests (Codeforces). It ranks in the top 500 in the preliminary selection of the American Invitational Mathematics Examination (AIME). It exceeds human PhD level on the physics, biology, and chemistry problem benchmark (GPQA).
 
-![Benchmark results for the OpenAI o1 model](/images/llama3-1/05-3.png)
+![Benchmark results for the OpenAI o1 model](/images/llama3-1/05-3.webp)
 
 The **OpenAI o1** series models not only improve the usefulness of the model. They also open a new path for the future development of AI technology. Currently, the o1 model has two versions, `o1-preview` and ` o1-mini`. `o1-preview` is suited for solving complex problems in various fields. `o1-mini` is faster, more cost-effective, and better at the code field.
 
-![Comparison of the o1-preview and o1-mini versions](/images/llama3-1/05-4.png)
+![Comparison of the o1-preview and o1-mini versions](/images/llama3-1/05-4.webp)
 
 Reference documents:
 
@@ -73,7 +73,7 @@ Then run `python model_download.py` in the terminal to start the download. Wait 
 
 > Note: remember to change `cache_dir` to your own model download path.
 
-![Terminal output showing the model download](/images/llama3-1/05-1.png)
+![Terminal output showing the model download](/images/llama3-1/05-1.webp)
 
 
 
@@ -229,7 +229,7 @@ if __name__ == "__main__":
 
 #### Implementation Principle
 
-![Diagram of the o1-like reasoning chain](/images/llama3-1/05-5.png)
+![Diagram of the o1-like reasoning chain](/images/llama3-1/05-5.webp)
 
 **Note:** The code only tries to implement the effect of an **`o1-like`** `Reasoning Chain`. It is not an o1 model that has the built-in `Chain of Thought` ability learned during `pretrain`.
 
@@ -256,7 +256,7 @@ python -m vllm.entrypoints.openai.api_server --model /root/autodl-tmp/LLM-Resear
 
 After loading finishes, you see the information below. That means the service started.
 
-![Terminal output showing the vLLM server started successfully](/images/llama3-1/05-2.png)
+![Terminal output showing the vLLM server started successfully](/images/llama3-1/05-2.webp)
 
 
 
@@ -270,10 +270,10 @@ Open the link http://127.0.0.1:6003/ in your local browser. You can then enter t
 
 We can try the example question, `How many Rs are in strawberry?`, to let the `Llama3.1-8B-Instruct` model with the reasoning chain give a reasoning result.
 
-![Streamlit app showing the reasoning chain output](/images/llama3-1/05-8.png)
+![Streamlit app showing the reasoning chain output](/images/llama3-1/05-8.webp)
 
 We can see that after **3** steps of reasoning and thinking, the final reasoning result is **correct**. The total reasoning time is still long. This matches the basic features of the o1 model: it trades more reasoning time for higher reasoning accuracy.
 
 **Note:** For comparison, go back to [WebDemo Deployment](/models/llama3-1/03-webdemo) and try the same question. The final result is clearly **wrong**.
 
-![WebDemo giving a wrong answer to the same question](/images/llama3-1/05-7.png)
+![WebDemo giving a wrong answer to the same question](/images/llama3-1/05-7.webp)

@@ -6,7 +6,7 @@ description: "Build a Streamlit chat demo for GLM-4-9B-chat and run it on a rema
 ## Environment Setup
 On the autodl platform, rent a machine with a 4090 or similar GPU that has 24 GB of video memory. Select the image PyTorch-->2.1.0-->3.10(ubuntu22.04)-->12.1 as shown below.
 Next, open the JupyterLab of the server you just rented. Open a terminal inside it to configure the environment, download the model, and run the demo.
-![Screenshot of the machine configuration options](/images/glm-4/image03-1.png)
+![Screenshot of the machine configuration options](/images/glm-4/image03-1.webp)
 Change the pip source and install the dependencies.
 ```bash
 # Upgrade pip
@@ -115,4 +115,4 @@ streamlit run /root/autodl-tmp/ChatBot.py --server.address 127.0.0.1 --server.po
 
 As shown below:
 
-![The GLM-4 chat demo running in the browser](/images/glm-4/image03-2.png)
+![The GLM-4 chat demo running in the browser](/images/glm-4/image03-2.webp)

@@ -15,7 +15,7 @@ InternLM2 is the second generation of the Shusheng Puyu large model. It releases
 Rent a machine with a 3090 or similar GPU with 24G of memory on the Autodl platform. In the image selection, choose PyTorch-->2.0.0-->3.8(ubuntu20.04)-->11.8 (any version above 11.3 works), as shown below.
 Next, open the JupyterLab of the server you just rented, and open a terminal to start environment setup, model download, and the run demo.
 
-![Screenshot of the machine configuration options](/images/internlm2/1.png)
+![Screenshot of the machine configuration options](/images/internlm2/1.webp)
 
 Change the pip source to speed up downloads, then install the dependency packages.
 
@@ -125,7 +125,7 @@ python api.py
 
 After loading finishes, the message below means it worked.
 
-![Screenshot of the api service loading log](/images/internlm2/2.png)
+![Screenshot of the api service loading log](/images/internlm2/2.webp)
 
 By default it is deployed on port 6006 and called with the POST method. You can call it with curl, as shown below:
 
@@ -157,4 +157,4 @@ The return value you get is shown below:
 {"response":"你好！有什么我可以帮助你的吗？","status":200,"time":"2024-02-05 18:08:19"}
 ```
 
-![Screenshot of the api call result](/images/internlm2/3.png)
+![Screenshot of the api call result](/images/internlm2/3.webp)

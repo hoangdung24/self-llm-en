@@ -138,7 +138,7 @@ python api.py
 
 After loading finishes, you see the information below. That means the service started.
 
-![Terminal output showing the API server started successfully](/images/llama3-1/01-1.png)
+![Terminal output showing the API server started successfully](/images/llama3-1/01-1.webp)
 
 The service listens on port 6006 by default and is called with the POST method. You can call it with curl, as shown below:
 
@@ -147,7 +147,7 @@ curl -X POST "http://127.0.0.1:6006" \
      -H 'Content-Type: application/json' \
      -d '{"prompt": "你好"}'
 ```
-![curl command calling the API and returning a response](/images/llama3-1/01-2.png)
+![curl command calling the API and returning a response](/images/llama3-1/01-2.webp)
 
 You can also call it with the `requests` library in Python, as shown below:
 
@@ -171,4 +171,4 @@ The return value looks like this:
 {"response":"你好！很高兴能为你提供帮助。有什么问题我可以回答或者协助你完成吗？","status":200,"time":"2024-06-07 12:24:31"}
 ```
 
-![API response shown in the terminal](/images/llama3-1/01-3.png)
+![API response shown in the terminal](/images/llama3-1/01-3.webp)

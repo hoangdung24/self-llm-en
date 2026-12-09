@@ -7,7 +7,7 @@ description: "Build a Streamlit chat demo for LLaMA3-8B-Instruct and serve it on
 
 Rent a GPU machine with 24G of VRAM, such as a 3090, on the autodl platform. Select the image `PyTorch-->2.1.0-->3.10(ubuntu20.04)-->12.1 ` as shown below.
 
-![Screenshot of the machine configuration options](/images/llama3/image-1.png)
+![Screenshot of the machine configuration options](/images/llama3/image-1.webp)
 Next, open the JupyterLab of the server you just rented, and open a terminal in it to start environment setup, model download, and the run demo.
 
 Switch the pip source to speed up the download and install the dependency packages.
@@ -133,4 +133,4 @@ streamlit run /root/autodl-tmp/chatBot.py --server.address 127.0.0.1 --server.po
 
 As shown below, you can see that LLaMA3 has a built-in chain of thought. The training dataset probably already held cot-style data. LLaMA3 is strong!
 
-![Screenshot of the LLaMA3 chatbot answering a question](/images/llama3/image-3.png)
+![Screenshot of the LLaMA3 chatbot answering a question](/images/llama3/image-3.webp)

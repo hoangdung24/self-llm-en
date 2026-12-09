@@ -14,7 +14,7 @@ InternLM2 is the second generation of the Shusheng Puyu large model. It releases
 
 Rent a machine with a 3090 or similar GPU with 24G of memory on the autodl platform. In the image selection, choose PyTorch-->2.0.0-->3.8(ubuntu20.04)-->11.8, as shown below.
 
-![Screenshot of the machine configuration options](/images/internlm2/1.png)
+![Screenshot of the machine configuration options](/images/internlm2/1.webp)
 Next, open the JupyterLab of the server you just rented, and open a terminal to start environment setup, model download, and the run demo.
 
 Change the pip source to speed up downloads, then install the dependency packages.

@@ -16,7 +16,7 @@ One 1080/2080 card can do efficient parameter fine-tuning. One 3090/4090 card ca
 ## Environment Setup
 On the autodl platform, rent a machine with a **single 3090 or similar card with 24G** of memory. Select the image PyTorch-->2.1.0-->3.10(ubuntu22.04)-->12.1 as shown below.
 Next, open the JupyterLab of the rented server and open a terminal there to start environment setup, model download, and the run demo.
-![Screenshot of the machine configuration options](/images/minicpm/image-1.png)
+![Screenshot of the machine configuration options](/images/minicpm/image-1.webp)
 
 Next, open the `JupyterLab` of the rented server and open a terminal there to start environment setup, model download, and running the `demo`.
 
@@ -100,4 +100,4 @@ llm('你好')
 
 As shown below:
 
-![Screenshot of the LangChain call result](/images/minicpm/image-10.png)
+![Screenshot of the LangChain call result](/images/minicpm/image-10.webp)

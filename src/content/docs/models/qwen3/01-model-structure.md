@@ -5,7 +5,7 @@ description: "A walkthrough of the Qwen3 dense and MoE model structures, with th
 
 ## Qwen3 Model Structure in Detail
 
-![Qwen3 model structure](/images/qwen3/01-01.png)
+![Qwen3 model structure](/images/qwen3/01-01.webp)
 
 ### Backbone network
 Most of the backbone is the same as Qwen2. See this reference: [https://github.com/datawhalechina/tiny-universe/tree/main/content/Qwen-blog](https://github.com/datawhalechina/tiny-universe/tree/main/content/Qwen-blog)
@@ -73,7 +73,7 @@ Each Qwen3MoeMLP instance is one expert, and it handles a specific task.
 
 The hidden states pass through a linear layer and go to the gate. The gate output is a tensor of shape (batch_size, seq_len, num_experts). Each element is the probability that the input at that position goes to a given expert. After every expert computes its result, the results are combined with a weighted sum to give the final output.
 
-![MoE structure](/images/qwen3/01-02.png)
+![MoE structure](/images/qwen3/01-02.webp)
 
 Code walkthrough of the MoE compute process:
 
@@ -95,7 +95,7 @@ for expert_idx in range(self.num_experts):
 ### MoeAttention improvements
 
 ### SparseMoeBlock
-![Shared expert mechanism comparison](/images/qwen3/01-03.png)
+![Shared expert mechanism comparison](/images/qwen3/01-03.webp)
 
 `Qwen3MoeSparseMoeBlock` removes the shared expert mechanism of `Qwen2MoeSparseMoeBlock`. This simplifies the model structure. In `Qwen2`, a shared expert network processes the input every time. This adds compute complexity and extra parameters. In `Qwen3`, the shared expert part is removed. The model only uses the experts selected by the gate. This cuts unneeded compute steps and resource use. `Qwen3` computes more efficiently. It avoids needless redundant work, which improves overall performance and speed.
 

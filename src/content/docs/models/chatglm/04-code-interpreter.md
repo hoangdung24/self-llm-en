@@ -9,7 +9,7 @@ description: "Run the ChatGLM3-6B Code Interpreter demo with the composite_demo 
 
 Because the project requires `python 3.10` or higher, we rent a GPU machine such as a 3090 with 24G of VRAM on the [autodl](https://www.autodl.com/) platform. Select the image `Miniconda` --> `conda3` --> `3.10(ubuntu20.04)` --> `11.8` as shown below.
 
-![Screenshot of the Miniconda image selection on AutoDL](/images/chatglm/image-4.png)
+![Screenshot of the Miniconda image selection on AutoDL](/images/chatglm/image-4.webp)
 
 Next, open the `JupyterLab` of the server you just rented. Open its terminal to start environment setup, model download, and demo execution.
 
@@ -92,4 +92,4 @@ streamlit run /root/autodl-tmp/ChatGLM3/composite_demo/main.py --server.address 
 
 As shown below, you can now enjoy the Code Interpreter.
 
-![Screenshot of the running Code Interpreter demo](/images/chatglm/image-5.png)
+![Screenshot of the running Code Interpreter demo](/images/chatglm/image-5.webp)

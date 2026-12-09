@@ -7,7 +7,7 @@ description: "Run GRPO reinforcement learning fine-tuning on Phi-4 (14B) with Un
 
 The test environment used on this page is a single A100 with 80GB of VRAM. You can switch to models of different parameter sizes as needed. In practice 4B with 24G of VRAM is enough.
 The framework used is Unsloth.
-![Unsloth banner](/images/phi4/image06-1.png)
+![Unsloth banner](/images/phi4/image06-1.webp)
 Unsloth is a framework with extreme emphasis on resource savings. It takes resource savings to the limit. Specifically, Unsloth can speed up fine-tuning of large language models such as Llama-3, Mistral, Phi-4, and Gemma by 2 times, cut memory usage by 70%, and keep accuracy unchanged.
 The official documentation is very complete. It gives detailed guidance on how to train your own custom model. It covers the basics such as installing and updating Unsloth, creating datasets, and running and deploying models. Unsloth makes it extremely easy to train a model such as Llama 3 locally or on platforms such as Google Colab and Kaggle. Unsloth simplifies the whole training workflow, including model loading, quantization, training, evaluation, running, saving, exporting, and integration with inference engines such as Ollama, llama.cpp, and vLLM.
 Unsloth works with the teams at Hugging Face, Google, and Meta regularly to fix bugs in LLM training and models. So when you train with Unsloth or use its models, you can expect the most accurate results. Unsloth is highly customizable and lets you change things such as the chat template or the dataset format. Unsloth also provides pre-built scripts for vision, text-to-speech (TTS), BERT, reinforcement learning (RL), and more. In addition, Unsloth supports all training methods and all Transformer-based models.
@@ -480,7 +480,7 @@ if False:
 
 ## Swanlab
 
-![SwanLab training dashboard](/images/phi4/image06-2.png)
+![SwanLab training dashboard](/images/phi4/image06-2.webp)
 
 > ++[SwanLab](https://github.com/swanhubx/swanlab)++ is an open-source model training recording tool for AI researchers. It provides training visualization, automatic log recording, hyperparameter recording, experiment comparison, and multi-person collaboration. On `SwanLab`, researchers can find training problems from intuitive visualization charts, compare multiple experiments to find research inspiration, and break down team communication barriers through online link sharing and organization-based multi-person collaborative training.
 
@@ -531,7 +531,7 @@ training_args = GRPOConfig(
 
 #### GRPO stage
 
-![GRPO loss curve](/images/phi4/image06-3.png)
+![GRPO loss curve](/images/phi4/image06-3.webp)
 After 400 steps the loss changes noticeably
 
 ## Tutorial summary

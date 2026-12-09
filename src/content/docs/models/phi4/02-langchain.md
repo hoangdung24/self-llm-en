@@ -50,7 +50,7 @@ model_dir = snapshot_download('LLM-Research/phi-4', cache_dir='/root/autodl-tmp'
 
 > Note: remember to change `cache_dir` to your own model download path.
 
-![Phi-4 model information page](/images/phi4/image02-1.png)
+![Phi-4 model information page](/images/phi4/image02-1.webp)
 
 ## Code Preparation
 
@@ -116,14 +116,14 @@ llm = Phi_4_LLM(mode_name_or_path = "/root/autodl-tmp/LLM-Research/phi-4")
 print(llm("你是谁"))
 ```
 
-![Phi-4 call result](/images/phi4/image02-2.png)
+![Phi-4 call result](/images/phi4/image02-2.webp)
 
 ## Error
 
 When I called the model I got an error, as shown in the figure below:
 
-![Phi-4 error message](/images/phi4/image02-3.png)
+![Phi-4 error message](/images/phi4/image02-3.webp)
 
 The cause of the error is that I first wrote the class name as Phi_4 in the LLM.py file. The line `from LLM import Phi_4_LLM` imports the `Phi_4_LLM` class from the `LLM` module. You only need to keep the two names the same. So after I changed Phi_4 to Phi_4_LLM, the call succeeded.
 
-![Phi-4 successful call after the fix](/images/phi4/image02-4.png)
+![Phi-4 successful call after the fix](/images/phi4/image02-4.webp)
