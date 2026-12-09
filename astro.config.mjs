@@ -5,6 +5,7 @@ import sitemap from '@astrojs/sitemap';
 import { unified } from '@astrojs/markdown-remark';
 import remarkMath from 'remark-math';
 import rehypeKatex from 'rehype-katex';
+import { rehypeImageOptimize } from './src/plugins/rehype-image-optimize.mjs';
 
 // https://astro.build/config
 export default defineConfig({
@@ -14,7 +15,10 @@ export default defineConfig({
 		// to unified to get remark-math + rehype-katex for KaTeX math blocks.
 		processor: unified({
 			remarkPlugins: [remarkMath],
-			rehypePlugins: [rehypeKatex],
+			rehypePlugins: [
+				[rehypeImageOptimize, { publicDir: 'public' }],
+				rehypeKatex,
+			],
 		}),
 	},
 	build: {
@@ -139,6 +143,13 @@ export default defineConfig({
 				},
 			],
 		}),
-		sitemap(),
+		sitemap({
+			// This is a static docs site with no per-page dates, so stamp every
+			// URL with the build date. A date that moves on each deploy tells
+			// crawlers the content may have changed.
+			serialize(item) {
+				return { ...item, lastmod: new Date().toISOString() };
+			},
+		}),
 	],
 });

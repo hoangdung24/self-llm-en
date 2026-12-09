@@ -19,7 +19,7 @@ CPU AI 395
 
 Download lemonade-server and install it.
 
-![](/images/qwen3/11-01.webp)
+![Lemonade Server download page](/images/qwen3/11-01.webp)
 > NPU needs a Windows 11 computer with an AMD Ryzen AI 300 series chip and the driver installed. Download and install the NPU driver first, then continue.
 
 First, change the `pip` source to speed up downloads, then install the dependency packages.
@@ -112,12 +112,12 @@ if __name__ == "__main__":
 ## Start the service
 > Type Lemonade Server in the menu bar to start it, and click the matching icon in the menu.
 
-![](/images/qwen3/11-02.webp)
+![Lemonade Server icon in the Windows menu bar](/images/qwen3/11-02.webp)
 
 Then select the matching model to start. It serves an OpenAI-compatible service endpoint.
 
 
-![](/images/qwen3/11-03.webp)
+![Selecting the Qwen3 model in Lemonade Server](/images/qwen3/11-03.webp)
 
 ## Service test
 
@@ -147,7 +147,7 @@ print(f"Response: {response.json()}")
 
 ```
 The returned result is below.
-![](/images/qwen3/11-04.webp)
+![Response from the Lemonade Server chat completion test](/images/qwen3/11-04.webp)
 
 
 ## Code preparation

@@ -5,7 +5,7 @@ description: "Fine-tune Phi-4 with LoRA for named entity recognition and monitor
 
 This section briefly introduces how to fine-tune the Phi-4 model with LoRA based on frameworks such as transformers and peft, and how to apply it to a named entity recognition (NER) task. We also use [SwanLab](https://github.com/swanhubx/swanlab) to monitor the training process and evaluate the model performance.
 
-![](/images/phi4/image05-9.webp)
+![Weighted loss curve for the Phi-4 NER fine-tuning run](/images/phi4/image05-9.webp)
 
 LoRA is an efficient fine-tuning method. For a deep look at its principles, see the blog post: [Zhihu | LoRA in simple terms](https://zhuanlan.zhihu.com/p/650197598).
 

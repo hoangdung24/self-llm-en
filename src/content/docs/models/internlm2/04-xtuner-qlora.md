@@ -6,7 +6,7 @@ description: "Fine-tune InternLM2-7B-chat with XTuner QLoRA on a custom dataset,
 ## Introduction to XTuner
 
 <div align="center">
-  <img src="https://github.com/InternLM/lmdeploy/assets/36994684/0cf8d00f-e86b-40ba-9b54-dc8f1bc6c8d8" width="300"/>
+  <img src="https://github.com/InternLM/lmdeploy/assets/36994684/0cf8d00f-e86b-40ba-9b54-dc8f1bc6c8d8" alt="XTuner logo" width="300"/>
   <br /><br />
 </div>
 
@@ -262,7 +262,7 @@ xtuner convert merge \
 When XTuner trains a multi turn chat model, it uses a more complete and efficient method, as shown below.
 
 <div align="center">
-<img src="https://github.com/LZHgrla/xtuner/assets/36994684/ec67b610-a3b2-4fa7-91ad-a9a235fdb820" alt="Image" width=1100" />
+<img src="https://github.com/LZHgrla/xtuner/assets/36994684/ec67b610-a3b2-4fa7-91ad-a9a235fdb820" alt="Diagram of how XTuner concatenates multi-turn chat sequences and computes loss in parallel" width="1100" />
 </div>
 
 We concatenate the multi turn chat, then input it to the model and compute the loss of each position in parallel. Only the loss of the Output part participates in the backward pass.

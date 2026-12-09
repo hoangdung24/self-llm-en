@@ -5,7 +5,8 @@
   "scripts": {
     "dev": "astro dev",
     "start": "astro dev",
-    "build": "astro build && node scripts/build-sw.mjs",
+    "build": "node scripts/build-og.mjs && astro build && node scripts/build-sw.mjs",
+    "og": "node scripts/build-og.mjs",
     "preview": "astro preview",
     "astro": "astro",
     "deploy": "npm run build && wrangler deploy"

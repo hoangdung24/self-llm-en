@@ -3,9 +3,32 @@
 // Render it, then add our font preload alongside it.
 import Default from '@astrojs/starlight/components/Head.astro';
 import woff2 from '@fontsource-variable/mulish/files/mulish-latin-wght-normal.woff2?url';
+
+// Preload the first content image of the page.
+//
+// Chapter images sit far down the HTML stream (the first image of
+// /models/deepseek-r1-distill-qwen/readme starts at byte ~137k of 138k, behind
+// ~95KB of inlined CSS). The browser cannot discover it until then, so it
+// cannot become an early LCP candidate. A <link rel="preload"> in the <head>
+// makes the image discoverable from the first bytes and lets it download in
+// parallel with HTML parsing. The matching <img> is marked in
+// src/plugins/rehype-image-optimize.mjs.
+const body = Astro.locals.starlightRoute.entry?.body ?? '';
+const firstImage = body.match(/!\[[^\]]*\]\((\/[^)\s]+)/)?.[1];
+
+// Starlight emits `twitter:card = summary_large_image` but no image, so shared
+// links render no card. Add a site-wide social preview image. Crawlers require
+// an absolute URL, so build it from the configured `site`.
+const socialImage = new URL('/og.png', import.meta.env.SITE).href;
 ---
 
 <Default><slot /></Default>
+
+<meta property="og:image" content={socialImage} />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="Self-LLM: Open-Source Large Model Usage Guide" />
+<meta name="twitter:image" content={socialImage} />
 
 <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png" />
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
@@ -19,6 +42,10 @@ import woff2 from '@fontsource-variable/mulish/files/mulish-latin-wght-normal.wo
 	type="font/woff2"
 	crossorigin="anonymous"
 />
+
+{firstImage && (
+	<link rel="preload" as="image" href={firstImage} fetchpriority="high" />
+)}
 
 <script is:inline>
 	// Register the Workbox service worker (see scripts/build-sw.mjs).

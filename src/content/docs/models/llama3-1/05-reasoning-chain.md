@@ -79,7 +79,7 @@ Then run `python model_download.py` in the terminal to start the download. Wait 
 
 ## **Code Preparation**
 
-#### **Core Code**
+### **Core Code**
 
 Create a file named `app_llama.py` under `/root/autodl-tmp` and put the content below in it. Save the file after pasting.
 
@@ -227,7 +227,7 @@ if __name__ == "__main__":
 
 
 
-#### Implementation Principle
+### Implementation Principle
 
 ![Diagram of the o1-like reasoning chain](/images/llama3-1/05-5.webp)
 
@@ -235,7 +235,7 @@ if __name__ == "__main__":
 
 
 
-#### Create a Service Compatible with the OpenAI API Interface
+### Create a Service Compatible with the OpenAI API Interface
 
 `LLaMA` is compatible with the `OpenAI API` protocol, so we can use `vLLM` to create an `OpenAI API` server directly. `vLLM` makes it very easy to deploy a server that implements the `OpenAI API` protocol. By default it starts the server at http://localhost:8000. The server hosts one model at a time and implements the list models, `completions`, and `chat completions` endpoints.
 
@@ -260,7 +260,7 @@ After loading finishes, you see the information below. That means the service st
 
 
 
-#### Start the Streamlit Interface
+### Start the Streamlit Interface
 
 ```shell
 streamlit run /root/autodl-tmp/app_llama.py --server.address 127.0.0.1 --server.port 6003

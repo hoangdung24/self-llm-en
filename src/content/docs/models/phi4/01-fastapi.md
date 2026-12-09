@@ -123,7 +123,7 @@ if __name__ == '__main__':
 
 ## API Deployment
 
-#### Start the api service
+### Start the api service
 
 Enter the following command in the terminal.
 
@@ -139,7 +139,7 @@ python /root/api.py
 By default the service deploys on port 6006. When loading finishes, the following message means success.
 ![Model loaded successfully](/images/phi4/image01-1.webp)
 
-#### (Optional) AutoDL platform - SSH port mapping
+### (Optional) AutoDL platform - SSH port mapping
 
 ```bash
 ssh -CNg -L 6006:127.0.0.1:6006 -p 【your autodl machine ssh port】 root@[your autodl machine address]

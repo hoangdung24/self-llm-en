@@ -29,6 +29,16 @@
 	--sl-font: 'Mulish Variable', 'Mulish Fallback', system-ui, -apple-system, sans-serif;
 }
 
+/* Reserve the vertical scrollbar gutter on the root element. Chapter pages are
+   taller than the viewport, so the scrollbar appears shortly after first paint.
+   Without a reserved gutter the viewport narrows by the scrollbar width when it
+   appears, which shifts the full-height sidebar and content (measured CLS 0.14
+   on /models/qwen3/01-model-structure). A stable gutter renders the scrollbar
+   space from the first frame, so nothing moves. */
+html {
+	scrollbar-gutter: stable;
+}
+
 /* Chapter figures. Source markdown wraps them in <div align='center'>, which
    Markdown does not parse, so they stay as <img>. Constrain width and keep
    the intrinsic ratio from the width/height attributes. */

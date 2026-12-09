@@ -63,7 +63,7 @@ We use the EvalScope model evaluation framework on the IQuiz dataset. This datas
 
 - Liu Yu is on vacation. He is suddenly asked to drive the boss to the airport. He is upset that his vacation plan is ruined, so he brakes hard while driving the boss. In the car, the boss suddenly says: "Xiao Liu, this is truly Xi'an with its long history. Sitting in the car feels like riding a carriage in ancient times." What does the boss mean?
 
-You can click [here](https://modelscope.cn/datasets/AI-ModelScope/IQuiz/dataPeview) to see how many you get right, then look forward to the AI model result.
+You can open the [IQuiz dataset on ModelScope](https://modelscope.cn/datasets/AI-ModelScope/IQuiz/dataPeview) to see how many you get right, then look forward to the AI model result.
 
 ### Step 1: Create a vLLM server
 
@@ -130,21 +130,21 @@ Open a new bash window, which is a terminal. Run the `python eval_api.py` comman
 
 Wait about 3 minutes and the evaluation finishes. The console output is shown below:
 
-![](/images/qwen3/04-01.webp)
+![Console output of the EvalScope evaluation run](/images/qwen3/04-01.webp)
 
 The result may have error, because we set temperature to 1.0 in the task config. A smaller value may give a more accurate result.
 The score of the model is good. The evaluation files are saved in `/root/autodl-tmp/outputs/Qwen3-8B/20250502_002809/reviews/Qwen3-8B`.
 
-![](/images/qwen3/04-02.webp)
+![IQ and EQ scores in the EvalScope review output](/images/qwen3/04-02.webp)
 
 ## EvalScope introduction:
 
 - EvalScope supports several model evaluation backends, including OpenAI API, OpenCompass, VLMEvalKit, and RAGEval.
 
-![](/images/qwen3/04-03.webp)
+![EvalScope supported evaluation backends](/images/qwen3/04-03.webp)
 
 - EvalScope also supports custom evaluation tasks and datasets, and many evaluation metrics.
 
-![](/images/qwen3/04-04.webp)
+![EvalScope custom evaluation tasks and metrics](/images/qwen3/04-04.webp)
 
 Model evaluation is key to verify and optimize large models. Through evaluation, we learn the performance, ability limits, and possible problems of a model. This makes sure that its behavior in real use meets the expectation, and it drives continuous improvement. Evaluation also checks the fairness and safety of a model, improves the user experience, and gives objective grounds for comparison between models. In the end, the evaluation results give key data for later version iterations. This protects the reliability and effectiveness of the model in real scenarios.

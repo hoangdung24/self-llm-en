@@ -23,5 +23,12 @@ pnpm-debug.log*
 # macOS
 .DS_Store
 
+# full-size originals of resized content images (not deployed)
+.originals-backup/
+
 # tooling
 .opencode/
+
+# favicon source files and backups (not deployed)
+public/.favicon-backup/
+favicon-candidate-*.png

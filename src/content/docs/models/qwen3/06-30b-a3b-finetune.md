@@ -5,7 +5,7 @@ description: "Fine-tune Qwen3-30B-A3B with LoRA on the Huanhuan dataset and trac
 
 This section gives a short guide on how to fine-tune the Qwen3-30B-A3B model with LoRA, based on frameworks such as transformers and peft. We use the **Huanhuan dataset** from the [Chat-甄嬛](https://github.com/KMnO4-zx/huanhuan-chat) project as the fine-tuning dataset. The goal is to build a personalized LLM that can mimic the dialogue style of Zhen Huan. The dataset path is [`../../dataset/huanhuan.json`](https://github.com/datawhalechina/self-llm/blob/master/dataset/huanhuan.json). We also use [SwanLab](https://github.com/swanhubx/swanlab) to monitor the training process and evaluate the model.
 
-![](/images/qwen3/06-01.webp)
+![Qwen3-30B-A3B LoRA fine-tuning first-page illustration](/images/qwen3/06-01.webp)
 
 > **LoRA** is an efficient fine-tuning method. For a deep look at the principle, see this blog: [Zhihu | LoRA in simple terms](https://zhuanlan.zhihu.com/p/650197598).
 
@@ -351,7 +351,7 @@ args = TrainingArguments(
 
 ### SwanLab Overview
 
-![](/images/qwen3/06-02.webp)
+![SwanLab run overview for the Qwen3-30B-A3B fine-tuning](/images/qwen3/06-02.webp)
 
 [SwanLab](https://github.com/swanhubx/swanlab) is an open-source model training logging tool for AI researchers. It gives training visualization, automatic logging, hyperparameter logging, experiment comparison, and multi-person collaboration. On `SwanLab`, a researcher can find training problems from clear visual charts, compare several experiments for research ideas, and share an online link and run multi-person training based on an organization. This breaks down team communication barriers.
 

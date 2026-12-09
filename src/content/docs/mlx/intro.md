@@ -83,12 +83,12 @@ The authors ran the Qwen3-8B model on a MacBook Pro with an M3 Max chip and 64 G
 <!-- ![Alt text](figs/qwen3_res_mlx.png) -->
 
 <div align=center>
-<img width="600" src="/images/mlx/qwen3_res_trm.webp"/>
+<img width="600" src="/images/mlx/qwen3_res_trm.webp" alt="Generation speed and peak memory of Qwen3-8B on CPU"/>
 <div align=center>Figure 1. Qwen3-8B on CPU</div>
 </div>
 
 <div align=center>
-<img width="600" src="/images/mlx/qwen3_res_mlx.webp"/>
+<img width="600" src="/images/mlx/qwen3_res_mlx.webp" alt="Generation speed and peak memory of Qwen3-8B with the MLX framework"/>
 <div align=center>Figure 2. Qwen3-8B with the MLX framework</div>
 </div>
 

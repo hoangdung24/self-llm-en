@@ -7,7 +7,7 @@ description: "Deploy GLM-4-9B-chat as a FastAPI service and call it with curl or
 
 On the [AutoDL](https://www.autodl.com/) platform, rent a machine with a 3090 or similar GPU that has 24 GB of video memory. Select the image `PyTorch`-->`2.1.0`-->`3.10(ubuntu22.04)`-->`12.1` as shown below.
 
-![](/images/glm-4/image01-1.webp)
+![AutoDL image selection showing PyTorch 2.1.0, Python 3.10, and CUDA 12.1](/images/glm-4/image01-1.webp)
 
 Next, open the `JupyterLab` of the server you just rented. Open a terminal inside it to configure the environment, download the model, and run the `demo`.
 
@@ -47,7 +47,7 @@ model_dir = snapshot_download('ZhipuAI/glm-4-9b-chat', cache_dir='/root/autodl-t
 
 The terminal output shown below means the download succeeded.
 
-![](/images/glm-4/image01-2.webp)
+![Terminal output showing the GLM-4 model download succeeded](/images/glm-4/image01-2.webp)
 
 ## Code Preparation
 
@@ -139,7 +139,7 @@ python api.py
 
 The terminal output below means the `api` service started successfully.
 
-![](/images/glm-4/image01-3.webp)
+![Terminal output showing the GLM-4 api service started on port 6006](/images/glm-4/image01-3.webp)
 
 The service deploys on port 6006 by default and is called with the POST method. You can open another terminal and call it with `curl`, as shown below:
 
@@ -162,7 +162,7 @@ The returned value is shown below:
 
 The result of the example call is shown below:
 
-![](/images/glm-4/image01-4.webp)
+![curl call to the GLM-4 api and the returned JSON response](/images/glm-4/image01-4.webp)
 
 You can also call it with the `requests` library in Python, as shown below:
 
@@ -182,7 +182,7 @@ if __name__ == '__main__':
 
 The call result is shown below:
 
-![](/images/glm-4/image01-5.webp)
+![Python requests call to the GLM-4 api and its output](/images/glm-4/image01-5.webp)
 
 > If you see the error below while using this tutorial
 >
